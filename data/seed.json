@@ -1,0 +1,48 @@
+{
+  "products": [
+    {"sku": "SKU-5001", "name": "Corrugated boxes (pack of 50)", "price": 24.00},
+    {"sku": "SKU-5002", "name": "Packaging film roll", "price": 61.50},
+    {"sku": "SKU-5003", "name": "Pallet wrap dispenser", "price": 18.75},
+    {"sku": "SKU-5004", "name": "Barcode labels (roll of 1000)", "price": 12.40},
+    {"sku": "SKU-5005", "name": "Steel strapping kit", "price": 89.00}
+  ],
+  "inventory": {"SKU-5001": 420, "SKU-5002": 130, "SKU-5003": 0, "SKU-5004": 960, "SKU-5005": 45},
+  "reorder_points": {"SKU-5001": 100, "SKU-5002": 50, "SKU-5003": 20, "SKU-5004": 200, "SKU-5005": 60},
+  "po_emails": [
+    {"id": "EM-1", "from": "buyer@retailco.example", "subject": "PO-9001 order",
+     "body": "Please supply:\nSKU-5001 x 100 @ 24.00\nSKU-5004 x 200 @ 12.40\nDeliver to RetailCo DC, Austin."},
+    {"id": "EM-2", "from": "ops@foodmart.example", "subject": "PO-9002 order",
+     "body": "Please supply:\nSKU-5002 x 40 @ 61.50\nSKU-5005 x 10 @ 89.00\nDeliver to FoodMart, Denver."},
+    {"id": "EM-3", "from": "buyer@retailco.example", "subject": "PO-9003 order - price query",
+     "body": "Please supply:\nSKU-5001 x 50 @ 21.00\nDeliver to RetailCo DC, Austin."},
+    {"id": "EM-4", "from": "store@hardwarehub.example", "subject": "PO-9004 order",
+     "body": "Please supply:\nSKU-5003 x 25 @ 18.75\nDeliver to HardwareHub, Reno."},
+    {"id": "EM-5", "from": "ops@foodmart.example", "subject": "PO-9005 order",
+     "body": "Please supply:\nSKU-5002 x 30 @ 61.50\nDeliver to FoodMart, Denver."}
+  ],
+  "deliveries": [
+    {"id": "SHP-3001", "customer": "RetailCo DC", "window": "08:00-10:00", "status": "scheduled",
+     "customer_reply": "Confirmed, gate code 4417, use dock 3."},
+    {"id": "SHP-3002", "customer": "FoodMart Denver", "window": "09:00-11:00", "status": "scheduled",
+     "customer_reply": "We cannot take delivery 09:00-11:00, please move to after 13:00."},
+    {"id": "SHP-3003", "customer": "HardwareHub Reno", "window": "10:00-12:00", "status": "scheduled",
+     "customer_reply": "Confirmed, no access notes."},
+    {"id": "SHP-3004", "customer": "RetailCo DC", "window": "14:00-16:00", "status": "delayed",
+     "customer_reply": "Confirmed, gate code 4417, use dock 3.", "delay_hours": 26}
+  ],
+  "shipments_watch": [
+    {"id": "SHP-3001", "status": "in_transit", "last_scan_hours_ago": 3, "eta_hours": 5},
+    {"id": "SHP-3004", "status": "delayed", "last_scan_hours_ago": 30, "eta_hours": -26},
+    {"id": "SHP-3005", "status": "in_transit", "last_scan_hours_ago": 49, "eta_hours": 2}
+  ],
+  "shifts": [
+    {"shift": "morning", "staff": 6, "forecast_orders": 210},
+    {"shift": "evening", "staff": 3, "forecast_orders": 60}
+  ],
+  "knowledge": [
+    {"id": "KB-1", "topic": "section 301", "answer": "Section 301 tariffs are additional US duties on specified goods originating in China, applied on top of normal duty rates; exposure is checked per HTS code before entry."},
+    {"id": "KB-2", "topic": "hts misclassification", "answer": "An HTS misclassification risk arises when a product's declared code does not match its material, function, or composition; it is resolved by re-checking the entry against the product specification, not by editing the filing to match a lower rate."},
+    {"id": "KB-3", "topic": "fda hold", "answer": "An FDA hold means the entry cannot be released until the FDA reviews the product's admissibility documents; the broker files the required data and the cargo stays at the port meanwhile."},
+    {"id": "KB-4", "topic": "demurrage", "answer": "Demurrage is the charge for keeping a container at the port beyond the free days allowed; it accrues daily until the container is picked up or returned."}
+  ]
+}
