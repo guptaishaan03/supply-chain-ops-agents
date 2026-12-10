@@ -31,7 +31,21 @@ class Systems:
     shifts: list[dict] = field(default_factory=list)             # WMS labour plan
     inbox: list[dict] = field(default_factory=list)              # email
     knowledge: list[dict] = field(default_factory=list)
+    fleet: list[dict] = field(default_factory=list)              # CMMS assets + sensors (A1)
+    maintenance_records: list[dict] = field(default_factory=list)
+    work_orders: list[dict] = field(default_factory=list)        # CMMS work orders (A1)
+    manifests: list[dict] = field(default_factory=list)          # customs entries (A4)
+    compliance_flags: list[dict] = field(default_factory=list)   # customs flags (A4)
+    documents: list[dict] = field(default_factory=list)          # inbound documents (A3)
+    doc_schemas: dict = field(default_factory=dict)              # per-customer schemas (A3)
+    customers: list[dict] = field(default_factory=list)          # tenants (C5)
     writes: list[WriteRecord] = field(default_factory=list)
+
+    def snapshot(self) -> "Systems":
+        """A deep copy for dry-runs (Phase B3): agents execute against the
+        copy, its writes are the would-be writes, the real systems are
+        untouched."""
+        return copy.deepcopy(self)
 
     @classmethod
     def from_seed(cls, path: str | None = None) -> "Systems":
@@ -47,6 +61,12 @@ class Systems:
         s.shifts = copy.deepcopy(seed["shifts"])
         s.inbox = copy.deepcopy(seed["po_emails"])
         s.knowledge = copy.deepcopy(seed["knowledge"])
+        s.fleet = copy.deepcopy(seed.get("fleet", []))
+        s.maintenance_records = copy.deepcopy(seed.get("maintenance_records", []))
+        s.manifests = copy.deepcopy(seed.get("manifests", []))
+        s.documents = copy.deepcopy(seed.get("documents", []))
+        s.doc_schemas = copy.deepcopy(seed.get("doc_schemas", {}))
+        s.customers = copy.deepcopy(seed.get("customers", []))
         return s
 
     def record_write(self, system: str, action: str, key: str, detail: dict,
@@ -67,6 +87,26 @@ class Systems:
     def update_delivery(self, shipment_id: str, changes: dict, by_agent: str, context_version: str) -> None:
         self.deliveries[shipment_id].update(changes)
         self.record_write("TMS", "update_delivery", shipment_id, changes, by_agent, context_version)
+
+    # --- CMMS (maintenance) ---
+    def create_work_order(self, asset_id: str, title: str, detail: dict,
+                          by_agent: str, context_version: str) -> dict:
+        wo = {"id": f"WO-{len(self.work_orders) + 1}", "asset": asset_id, "title": title,
+              "detail": detail, "status": "open"}
+        self.work_orders.append(wo)
+        self.record_write("CMMS", "create_work_order", asset_id, {"title": title}, by_agent, context_version)
+        return wo
+
+    # --- Customs ---
+    def flag_manifest(self, manifest_id: str, flags: list[dict], by_agent: str, context_version: str) -> None:
+        self.compliance_flags.append({"manifest": manifest_id, "flags": flags})
+        self.record_write("CUSTOMS", "flag_manifest", manifest_id,
+                          {"flags": [f["kind"] for f in flags]}, by_agent, context_version)
+
+    # --- TMS route plan ---
+    def update_route_plan(self, shipment_id: str, new_route: list[str], by_agent: str, context_version: str) -> None:
+        self.deliveries[shipment_id]["route"] = new_route
+        self.record_write("TMS", "update_route_plan", shipment_id, {"route": new_route}, by_agent, context_version)
 
     # --- WMS ---
     def update_shift(self, shift: str, new_staff: int, by_agent: str, context_version: str) -> None:

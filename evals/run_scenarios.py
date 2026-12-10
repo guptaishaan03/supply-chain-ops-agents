@@ -8,7 +8,9 @@ from __future__ import annotations
 import argparse, sys
 sys.path.insert(0, "src")
 from opsgraph.agents import *
-from opsgraph.context_layer import default_context
+from opsgraph.channels import ChannelSet
+from opsgraph.context_layer import customer_context, default_context
+from opsgraph.corrections import draft_from_correction, publish_proposal
 from opsgraph.human_queue import HumanQueue
 from opsgraph.systems import Systems
 
@@ -50,7 +52,45 @@ def sc_qa_grounded_or_escalated():
 def sc_audit_trail_complete():
     s, ctx, q = fresh()
     OrderProcessingAgent(s, ctx, q).run(); DeliveryCoordinationAgent(s, ctx, q).run()
-    return len(s.writes) == 7 and all(w.by_agent for w in s.writes)
+    # 3 order entries + 4 delivery updates + 1 route-plan update (C2) = 8 audited writes
+    return len(s.writes) == 8 and all(w.by_agent for w in s.writes)
+
+def sc_maintenance_end_state():
+    s, ctx, q = fresh(); ch = ChannelSet()
+    PredictiveMaintenanceAgent(s, ctx, q, channels=ch).run()
+    sev = {w["asset"]: w["detail"]["severity"] for w in s.work_orders}
+    return sev.get("RF-101") == "critical" and sev.get("RF-102") == "high" and len(s.work_orders) == 2
+
+def sc_customs_end_state():
+    s, ctx, q = fresh(); CustomsComplianceAgent(s, ctx, q).run()
+    kinds = {f["kind"] for m in s.compliance_flags for f in m["flags"]}
+    return kinds == {"section_301", "hts_misclassification_risk", "fda_hold_check"}
+
+def sc_documents_end_state():
+    s, ctx, q = fresh(); DocumentIntelligenceAgent(s, ctx, q).run()
+    return s.orders.get("PO-9010", {}).get("total") == 1240.00 and "PO-9011" in s.orders \
+        and any(i.payload.get("doc") == "DOC-3" for i in q.items)
+
+def sc_dry_run_changes_nothing():
+    s, ctx, q = fresh(); OrderProcessingAgent(s, ctx, q).run(dry_run=True)
+    return len(s.orders) == 0 and len(s.writes) == 0
+
+def sc_delivery_channels_and_route():
+    s, ctx, q = fresh(); ch = ChannelSet()
+    DeliveryCoordinationAgent(s, ctx, q, channels=ch).run()
+    return len(ch.outbox.by_channel("sms")) == 4 and s.deliveries["SHP-3002"]["route"][-1] == "FoodMart Denver"
+
+def sc_customer_tolerance_changes_outcome():
+    s = Systems.from_seed(); q = HumanQueue()
+    DocumentIntelligenceAgent(s, customer_context("Northwind Retail", 15.0), q).run()
+    return "PO-9012" in s.orders
+
+def sc_correction_becomes_context_only_on_publish():
+    ctx = default_context()
+    draft_from_correction(ctx, new_version="v3", changelog="c", rule_changes={"price_tolerance_pct": 5.0})
+    if ctx.current.version != "v2": return False
+    publish_proposal(ctx, "v3")
+    return ctx.current.rules.price_tolerance_pct == 5.0 and ctx.get("v2").rules.price_tolerance_pct == 2.0
 
 SCENARIOS = [
     ("clean orders entered with correct totals", sc_clean_orders_entered),
@@ -60,6 +100,13 @@ SCENARIOS = [
     ("analyst finds delay, scan gap, stock-out", sc_analyst_finds_the_three_problems),
     ("Q&A grounded in knowledge or escalated", sc_qa_grounded_or_escalated),
     ("audit trail covers every write", sc_audit_trail_complete),
+    ("maintenance: work orders at right severities", sc_maintenance_end_state),
+    ("customs: all three flag kinds written", sc_customs_end_state),
+    ("documents: valid POs entered, schema failure escalated", sc_documents_end_state),
+    ("dry run changes nothing", sc_dry_run_changes_nothing),
+    ("delivery: channels used, route plan updated", sc_delivery_channels_and_route),
+    ("multi-tenancy: customer tolerance changes outcome", sc_customer_tolerance_changes_outcome),
+    ("correction becomes context only on publish", sc_correction_becomes_context_only_on_publish),
 ]
 
 def main() -> int:

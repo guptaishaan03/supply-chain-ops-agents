@@ -11,21 +11,36 @@ agent LLM calls go through the gateway (entity-guarded semantic cache,
 rate limits, cost telemetry), and this repo supplies the supply-chain
 domain the gateway's P2 target needs.
 
-## The five agents
+## The agents
 | Agent | What it does | End state it owns |
 |---|---|---|
-| Order Processing | Reads PO emails, checks every line against list price (Context Layer tolerance) and stock, enters clean orders | Orders in the ERP with stock allocated; bad POs escalated, never entered |
-| Delivery Coordination | Confirms delivery windows, attaches customer access notes to the route plan, reschedules rejections | Deliveries confirmed/rescheduled in the TMS |
-| Labor Optimization | Forecasts workload vs scheduled staff, proposes shift moves | WMS staffing — **only after human approval** |
-| Ops Analyst | Watches shipments and inventory continuously | Ranked findings: delays, scan gaps, stock below reorder point |
+| Order Processing | Reads PO emails, checks every line against list price (Context Layer tolerance) and stock, enters clean orders; supports a **dry-run sandbox mode** | Orders in the ERP with stock allocated; bad POs escalated, never entered |
+| Document Intelligence | Ingests POs from **PDF text and EDI**, validates each against its customer's schema | Valid documents entered; schema failures escalated with the exact missing fields |
+| Delivery Coordination | Confirms delivery windows over **SMS/voice**, attaches access notes, reschedules rejections and **re-sequences the route plan** | Deliveries confirmed/rescheduled in the TMS, route plan updated |
+| Labor Optimization | Forecasts workload vs scheduled staff, proposes shift moves, approval surfaced in **Slack** | WMS staffing — **only after human approval** |
+| Predictive Maintenance | Watches fleet sensors + maintenance records, scores failure risk from Context Layer thresholds | CMMS work orders; severity-tiered escalation (queue, and a voice call when cargo is at risk) |
+| Customs Compliance | Checks every manifest line: Section 301 exposure, HTS watchlist, FDA categories | Customs flags written with KB-cited reasons; high severity escalated |
+| Ops Analyst | Watches shipments, inventory, and documents continuously | Ranked findings, **each with its root cause** |
 | Shipping Q&A | Answers customs/shipping questions from the knowledge base, citing the entry | Grounded answers — or an escalation, never an improvisation |
+| Continuous Improvement | Compares every agent's run metrics against its rolling baseline, persists findings across runs | Drift (e.g. exception-rate climb) opened as queue items between incidents |
+
+Platform pieces: versioned **Context Layer with a Logistics Graph**
+(entity relationships), **Prompt Budget Manager** (priority-trimmed
+assembly under a token cap, every assembly logged), validation layer
+for every write, **correction-to-Context loop** (human overrides draft
+proposed Context versions; nothing auto-applies), **multi-tenancy**
+(customer-scoped contexts and schemas — the same PO enters for one
+customer and escalates for another), a **cache-invalidation bridge** to
+llm-gateway, and an **MCP server** (`python -m opsgraph.mcp_server`)
+exposing the agents as tools. Full Pedestal coverage accounting:
+`docs/PEDESTAL_COVERAGE_PLAN.md`.
 
 ## Run it
 ```bash
 pip install -e ".[dev]"
 python demo.py                        # full run over the seed operation, with trace
-pytest -q                             # 11 tests
-python evals/run_scenarios.py         # 7 end-state scenarios, CI gate
+pytest -q                             # 26 tests
+python evals/run_scenarios.py         # 14 end-state scenarios, CI gate
 uvicorn opsgraph.api:app --app-dir src --port 8001
 ```
 

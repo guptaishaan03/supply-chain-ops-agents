@@ -30,9 +30,11 @@ class GatewayLLM:
 
     def complete(self, prompt: str, client_id: str = "opsgraph") -> str:
         try:
+            # trust_env=False: some environments export a malformed no_proxy
+            # (bracketed IPv6) that crashes httpx URL parsing
             r = httpx.post(f"{self.base_url}/v1/chat",
                            json={"prompt": prompt, "client_id": client_id},
-                           timeout=self.timeout)
+                           timeout=self.timeout, trust_env=False)
             if r.status_code == 200:
                 self.gateway_hits += 1
                 return r.json()["response"]

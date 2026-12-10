@@ -1,48 +1,332 @@
 {
   "products": [
-    {"sku": "SKU-5001", "name": "Corrugated boxes (pack of 50)", "price": 24.00},
-    {"sku": "SKU-5002", "name": "Packaging film roll", "price": 61.50},
-    {"sku": "SKU-5003", "name": "Pallet wrap dispenser", "price": 18.75},
-    {"sku": "SKU-5004", "name": "Barcode labels (roll of 1000)", "price": 12.40},
-    {"sku": "SKU-5005", "name": "Steel strapping kit", "price": 89.00}
+    {
+      "sku": "SKU-5001",
+      "name": "Corrugated boxes (pack of 50)",
+      "price": 24.0
+    },
+    {
+      "sku": "SKU-5002",
+      "name": "Packaging film roll",
+      "price": 61.5
+    },
+    {
+      "sku": "SKU-5003",
+      "name": "Pallet wrap dispenser",
+      "price": 18.75
+    },
+    {
+      "sku": "SKU-5004",
+      "name": "Barcode labels (roll of 1000)",
+      "price": 12.4
+    },
+    {
+      "sku": "SKU-5005",
+      "name": "Steel strapping kit",
+      "price": 89.0
+    }
   ],
-  "inventory": {"SKU-5001": 420, "SKU-5002": 130, "SKU-5003": 0, "SKU-5004": 960, "SKU-5005": 45},
-  "reorder_points": {"SKU-5001": 100, "SKU-5002": 50, "SKU-5003": 20, "SKU-5004": 200, "SKU-5005": 60},
+  "inventory": {
+    "SKU-5001": 420,
+    "SKU-5002": 130,
+    "SKU-5003": 0,
+    "SKU-5004": 960,
+    "SKU-5005": 45
+  },
+  "reorder_points": {
+    "SKU-5001": 100,
+    "SKU-5002": 50,
+    "SKU-5003": 20,
+    "SKU-5004": 200,
+    "SKU-5005": 60
+  },
   "po_emails": [
-    {"id": "EM-1", "from": "buyer@retailco.example", "subject": "PO-9001 order",
-     "body": "Please supply:\nSKU-5001 x 100 @ 24.00\nSKU-5004 x 200 @ 12.40\nDeliver to RetailCo DC, Austin."},
-    {"id": "EM-2", "from": "ops@foodmart.example", "subject": "PO-9002 order",
-     "body": "Please supply:\nSKU-5002 x 40 @ 61.50\nSKU-5005 x 10 @ 89.00\nDeliver to FoodMart, Denver."},
-    {"id": "EM-3", "from": "buyer@retailco.example", "subject": "PO-9003 order - price query",
-     "body": "Please supply:\nSKU-5001 x 50 @ 21.00\nDeliver to RetailCo DC, Austin."},
-    {"id": "EM-4", "from": "store@hardwarehub.example", "subject": "PO-9004 order",
-     "body": "Please supply:\nSKU-5003 x 25 @ 18.75\nDeliver to HardwareHub, Reno."},
-    {"id": "EM-5", "from": "ops@foodmart.example", "subject": "PO-9005 order",
-     "body": "Please supply:\nSKU-5002 x 30 @ 61.50\nDeliver to FoodMart, Denver."}
+    {
+      "id": "EM-1",
+      "from": "buyer@retailco.example",
+      "subject": "PO-9001 order",
+      "body": "Please supply:\nSKU-5001 x 100 @ 24.00\nSKU-5004 x 200 @ 12.40\nDeliver to RetailCo DC, Austin."
+    },
+    {
+      "id": "EM-2",
+      "from": "ops@foodmart.example",
+      "subject": "PO-9002 order",
+      "body": "Please supply:\nSKU-5002 x 40 @ 61.50\nSKU-5005 x 10 @ 89.00\nDeliver to FoodMart, Denver."
+    },
+    {
+      "id": "EM-3",
+      "from": "buyer@retailco.example",
+      "subject": "PO-9003 order - price query",
+      "body": "Please supply:\nSKU-5001 x 50 @ 21.00\nDeliver to RetailCo DC, Austin."
+    },
+    {
+      "id": "EM-4",
+      "from": "store@hardwarehub.example",
+      "subject": "PO-9004 order",
+      "body": "Please supply:\nSKU-5003 x 25 @ 18.75\nDeliver to HardwareHub, Reno."
+    },
+    {
+      "id": "EM-5",
+      "from": "ops@foodmart.example",
+      "subject": "PO-9005 order",
+      "body": "Please supply:\nSKU-5002 x 30 @ 61.50\nDeliver to FoodMart, Denver."
+    }
   ],
   "deliveries": [
-    {"id": "SHP-3001", "customer": "RetailCo DC", "window": "08:00-10:00", "status": "scheduled",
-     "customer_reply": "Confirmed, gate code 4417, use dock 3."},
-    {"id": "SHP-3002", "customer": "FoodMart Denver", "window": "09:00-11:00", "status": "scheduled",
-     "customer_reply": "We cannot take delivery 09:00-11:00, please move to after 13:00."},
-    {"id": "SHP-3003", "customer": "HardwareHub Reno", "window": "10:00-12:00", "status": "scheduled",
-     "customer_reply": "Confirmed, no access notes."},
-    {"id": "SHP-3004", "customer": "RetailCo DC", "window": "14:00-16:00", "status": "delayed",
-     "customer_reply": "Confirmed, gate code 4417, use dock 3.", "delay_hours": 26}
+    {
+      "id": "SHP-3001",
+      "customer": "RetailCo DC",
+      "window": "08:00-10:00",
+      "status": "scheduled",
+      "customer_reply": "Confirmed, gate code 4417, use dock 3.",
+      "route": [
+        "Depot",
+        "RetailCo DC",
+        "End"
+      ]
+    },
+    {
+      "id": "SHP-3002",
+      "customer": "FoodMart Denver",
+      "window": "09:00-11:00",
+      "status": "scheduled",
+      "customer_reply": "We cannot take delivery 09:00-11:00, please move to after 13:00.",
+      "route": [
+        "Depot",
+        "FoodMart Denver",
+        "End"
+      ]
+    },
+    {
+      "id": "SHP-3003",
+      "customer": "HardwareHub Reno",
+      "window": "10:00-12:00",
+      "status": "scheduled",
+      "customer_reply": "Confirmed, no access notes.",
+      "route": [
+        "Depot",
+        "HardwareHub Reno",
+        "End"
+      ]
+    },
+    {
+      "id": "SHP-3004",
+      "customer": "RetailCo DC",
+      "window": "14:00-16:00",
+      "status": "delayed",
+      "customer_reply": "Confirmed, gate code 4417, use dock 3.",
+      "delay_hours": 26,
+      "route": [
+        "Depot",
+        "RetailCo DC",
+        "End"
+      ]
+    }
   ],
   "shipments_watch": [
-    {"id": "SHP-3001", "status": "in_transit", "last_scan_hours_ago": 3, "eta_hours": 5},
-    {"id": "SHP-3004", "status": "delayed", "last_scan_hours_ago": 30, "eta_hours": -26},
-    {"id": "SHP-3005", "status": "in_transit", "last_scan_hours_ago": 49, "eta_hours": 2}
+    {
+      "id": "SHP-3001",
+      "status": "in_transit",
+      "last_scan_hours_ago": 3,
+      "eta_hours": 5
+    },
+    {
+      "id": "SHP-3004",
+      "status": "delayed",
+      "last_scan_hours_ago": 30,
+      "eta_hours": -26
+    },
+    {
+      "id": "SHP-3005",
+      "status": "in_transit",
+      "last_scan_hours_ago": 49,
+      "eta_hours": 2
+    }
   ],
   "shifts": [
-    {"shift": "morning", "staff": 6, "forecast_orders": 210},
-    {"shift": "evening", "staff": 3, "forecast_orders": 60}
+    {
+      "shift": "morning",
+      "staff": 6,
+      "forecast_orders": 210
+    },
+    {
+      "shift": "evening",
+      "staff": 3,
+      "forecast_orders": 60
+    }
   ],
   "knowledge": [
-    {"id": "KB-1", "topic": "section 301", "answer": "Section 301 tariffs are additional US duties on specified goods originating in China, applied on top of normal duty rates; exposure is checked per HTS code before entry."},
-    {"id": "KB-2", "topic": "hts misclassification", "answer": "An HTS misclassification risk arises when a product's declared code does not match its material, function, or composition; it is resolved by re-checking the entry against the product specification, not by editing the filing to match a lower rate."},
-    {"id": "KB-3", "topic": "fda hold", "answer": "An FDA hold means the entry cannot be released until the FDA reviews the product's admissibility documents; the broker files the required data and the cargo stays at the port meanwhile."},
-    {"id": "KB-4", "topic": "demurrage", "answer": "Demurrage is the charge for keeping a container at the port beyond the free days allowed; it accrues daily until the container is picked up or returned."}
+    {
+      "id": "KB-1",
+      "topic": "section 301",
+      "answer": "Section 301 tariffs are additional US duties on specified goods originating in China, applied on top of normal duty rates; exposure is checked per HTS code before entry."
+    },
+    {
+      "id": "KB-2",
+      "topic": "hts misclassification",
+      "answer": "An HTS misclassification risk arises when a product's declared code does not match its material, function, or composition; it is resolved by re-checking the entry against the product specification, not by editing the filing to match a lower rate."
+    },
+    {
+      "id": "KB-3",
+      "topic": "fda hold",
+      "answer": "An FDA hold means the entry cannot be released until the FDA reviews the product's admissibility documents; the broker files the required data and the cargo stays at the port meanwhile."
+    },
+    {
+      "id": "KB-4",
+      "topic": "demurrage",
+      "answer": "Demurrage is the charge for keeping a container at the port beyond the free days allowed; it accrues daily until the container is picked up or returned."
+    }
+  ],
+  "fleet": [
+    {
+      "id": "RF-101",
+      "type": "reefer truck",
+      "cargo_at_risk": true,
+      "sensors": {
+        "temp_c": 11.5,
+        "vibration": 3.1,
+        "hours_since_service": 400
+      }
+    },
+    {
+      "id": "RF-102",
+      "type": "reefer truck",
+      "cargo_at_risk": false,
+      "sensors": {
+        "temp_c": 4.2,
+        "vibration": 9.4,
+        "hours_since_service": 2100
+      }
+    },
+    {
+      "id": "FL-201",
+      "type": "forklift",
+      "cargo_at_risk": false,
+      "sensors": {
+        "temp_c": 22.0,
+        "vibration": 2.0,
+        "hours_since_service": 300
+      }
+    }
+  ],
+  "maintenance_records": [
+    {
+      "asset": "RF-102",
+      "note": "Bearing wear noted at last inspection; monitor vibration.",
+      "days_ago": 20
+    },
+    {
+      "asset": "RF-101",
+      "note": "Cooling unit serviced; no faults found.",
+      "days_ago": 45
+    }
+  ],
+  "manifests": [
+    {
+      "id": "MFT-1",
+      "lines": [
+        {
+          "desc": "Laptop docking stations",
+          "hts": "8471.30",
+          "origin": "CN",
+          "category": "electronics"
+        },
+        {
+          "desc": "Power supplies",
+          "hts": "8504.40",
+          "origin": "CN",
+          "category": "electronics"
+        }
+      ]
+    },
+    {
+      "id": "MFT-2",
+      "lines": [
+        {
+          "desc": "Mixed hardware assortment",
+          "hts": "9999.99",
+          "origin": "VN",
+          "category": "hardware"
+        }
+      ]
+    },
+    {
+      "id": "MFT-3",
+      "lines": [
+        {
+          "desc": "Packaged snacks",
+          "hts": "2106.90",
+          "origin": "MX",
+          "category": "food"
+        }
+      ]
+    }
+  ],
+  "documents": [
+    {
+      "id": "DOC-1",
+      "kind": "pdf_po",
+      "customer": "RetailCo",
+      "text": "PURCHASE ORDER\nPO Number: PO-9010\nLines:\nSKU-5004 x 100 @ 12.40\nDelivery Address: RetailCo DC, Austin"
+    },
+    {
+      "id": "DOC-2",
+      "kind": "edi_po",
+      "customer": "FoodMart",
+      "text": "ST*850*0001~BEG*00*SA*PO-9011~PO1*1*10*EA*61.50**SK*SKU-5002~CTT*1~SE*5*0001~"
+    },
+    {
+      "id": "DOC-3",
+      "kind": "pdf_invoice",
+      "customer": "RetailCo",
+      "text": "INVOICE\nLines:\nSKU-5001 x 10 @ 24.00\nDelivery Address: RetailCo DC, Austin"
+    },
+    {
+      "id": "DOC-4",
+      "kind": "pdf_po",
+      "customer": "Northwind Retail",
+      "text": "PURCHASE ORDER\nPO Number: PO-9012\nLines:\nSKU-5001 x 10 @ 21.00\nDelivery Address: Northwind, Seattle"
+    }
+  ],
+  "doc_schemas": {
+    "RetailCo": {
+      "pdf_po": [
+        "po_number",
+        "lines",
+        "delivery_address"
+      ],
+      "pdf_invoice": [
+        "po_number",
+        "lines",
+        "delivery_address"
+      ]
+    },
+    "FoodMart": {
+      "edi_po": [
+        "po_number",
+        "lines"
+      ]
+    },
+    "Northwind Retail": {
+      "pdf_po": [
+        "po_number",
+        "lines",
+        "delivery_address"
+      ]
+    }
+  },
+  "customers": [
+    {
+      "name": "RetailCo",
+      "price_tolerance_pct": 2.0
+    },
+    {
+      "name": "FoodMart",
+      "price_tolerance_pct": 2.0
+    },
+    {
+      "name": "Northwind Retail",
+      "price_tolerance_pct": 15.0
+    }
   ]
 }

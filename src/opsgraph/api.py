@@ -4,8 +4,11 @@ from __future__ import annotations
 from fastapi import FastAPI
 from pydantic import BaseModel
 
-from .agents import (DeliveryCoordinationAgent, LaborOptimizationAgent,
-                     OpsAnalystAgent, OrderProcessingAgent, ShippingQAAgent)
+from .agents import (CustomsComplianceAgent, DeliveryCoordinationAgent,
+                     DocumentIntelligenceAgent, LaborOptimizationAgent,
+                     OpsAnalystAgent, OrderProcessingAgent,
+                     PredictiveMaintenanceAgent, ShippingQAAgent)
+from .channels import ChannelSet
 from .context_layer import default_context
 from .human_queue import HumanQueue
 from .systems import Systems
@@ -15,8 +18,9 @@ def create_app() -> FastAPI:
     systems = Systems.from_seed()
     ctx = default_context()
     queue = HumanQueue()
-    labor = LaborOptimizationAgent(systems, ctx, queue)
-    state = {"systems": systems, "ctx": ctx, "queue": queue, "labor": labor}
+    channels = ChannelSet()
+    labor = LaborOptimizationAgent(systems, ctx, queue, channels=channels)
+    state = {"systems": systems, "ctx": ctx, "queue": queue, "labor": labor, "channels": channels}
     app.state.opsgraph = state
 
     @app.get("/health")
@@ -30,8 +34,33 @@ def create_app() -> FastAPI:
 
     @app.post("/agents/delivery-coordination/run")
     async def run_delivery():
-        run = DeliveryCoordinationAgent(systems, ctx, queue).run()
+        run = DeliveryCoordinationAgent(systems, ctx, queue, channels=channels).run()
         return {"actions": run.actions, "llm_calls": run.llm_calls}
+
+    @app.post("/agents/order-processing/dry-run")
+    async def dry_run_orders():
+        run = OrderProcessingAgent(systems, ctx, queue).run(dry_run=True)
+        return {"actions": run.actions, "escalations": run.escalations, "dry_run": True}
+
+    @app.post("/agents/predictive-maintenance/run")
+    async def run_maintenance():
+        run, findings = PredictiveMaintenanceAgent(systems, ctx, queue, channels=channels).run()
+        return {"findings": findings, "actions": run.actions}
+
+    @app.post("/agents/customs-compliance/run")
+    async def run_customs():
+        run, flags = CustomsComplianceAgent(systems, ctx, queue).run()
+        return {"flags": flags, "actions": run.actions}
+
+    @app.post("/agents/document-intelligence/run")
+    async def run_documents():
+        run = DocumentIntelligenceAgent(systems, ctx, queue).run()
+        return {"actions": run.actions, "escalations": run.escalations}
+
+    @app.get("/outbox")
+    async def outbox():
+        return [{"channel": m.channel, "to": m.to, "kind": m.kind, "body": m.body}
+                for m in channels.outbox.messages]
 
     @app.post("/agents/labor/propose")
     async def propose_labor():

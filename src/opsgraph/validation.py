@@ -33,3 +33,30 @@ def validate_order_entry(lines: list[dict], systems, rules, context_version: str
             reasons.append(f"{line['sku']}: needs {line['qty']}, only "
                            f"{systems.inventory.get(line['sku'], 0)} in stock")
     return Verdict(ok=not reasons, reasons=reasons, context_version=context_version)
+
+def validate_delivery_update(shipment: dict, changes: dict, context_version: str) -> Verdict:
+    reasons = []
+    if "window" in changes:
+        w = changes["window"]
+        if not (isinstance(w, str) and "-" in w and ":" in w):
+            reasons.append(f"window {w!r} is not a HH:MM-HH:MM range")
+    if changes.get("status") == "confirmed" and not shipment.get("customer_reply"):
+        reasons.append("cannot confirm a delivery the customer never replied to")
+    return Verdict(ok=not reasons, reasons=reasons, context_version=context_version)
+
+def validate_shift_change(shifts: list[dict], shift: str, new_staff: int, context_version: str) -> Verdict:
+    reasons = []
+    cur = next((x for x in shifts if x["shift"] == shift), None)
+    if cur is None:
+        reasons.append(f"unknown shift {shift}")
+    elif new_staff < 0:
+        reasons.append("staff count cannot be negative")
+    elif new_staff == cur["staff"]:
+        reasons.append("no change proposed")
+    return Verdict(ok=not reasons, reasons=reasons, context_version=context_version)
+
+def validate_work_order(systems, asset_id: str, context_version: str) -> Verdict:
+    reasons = []
+    if not any(a["id"] == asset_id for a in systems.fleet):
+        reasons.append(f"unknown asset {asset_id}")
+    return Verdict(ok=not reasons, reasons=reasons, context_version=context_version)
