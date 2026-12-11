@@ -39,6 +39,7 @@ exposing the agents as tools. Full Pedestal coverage accounting:
 ```bash
 pip install -e ".[dev]"
 python demo.py                        # full run over the seed operation, with trace
+python demo_gateway.py                # joint demo: agents through the llm-gateway, live cache + invalidation
 pytest -q                             # 26 tests
 python evals/run_scenarios.py         # 14 end-state scenarios, CI gate
 uvicorn opsgraph.api:app --app-dir src --port 8001
