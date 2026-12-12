@@ -13,6 +13,7 @@ from opsgraph.context_layer import customer_context, default_context
 from opsgraph.corrections import draft_from_correction, publish_proposal
 from opsgraph.human_queue import HumanQueue
 from opsgraph.systems import Systems
+from opsgraph.orchestrator import Orchestrator
 
 def fresh():
     return Systems.from_seed(), default_context(), HumanQueue()
@@ -92,7 +93,16 @@ def sc_correction_becomes_context_only_on_publish():
     publish_proposal(ctx, "v3")
     return ctx.current.rules.price_tolerance_pct == 5.0 and ctx.get("v2").rules.price_tolerance_pct == 2.0
 
+def sc_full_operation_end_state():
+    s, ctx, q = fresh()
+    report = Orchestrator(s, ctx, q).run_operation()
+    o = report.outcomes
+    return (o["orders_entered"] == 5 and o["work_orders_raised"] == 2
+            and o["customs_flags"] == 3 and o["audited_writes"] == len(s.writes)
+            and s.deliveries["SHP-3002"]["status"] == "rescheduled")
+
 SCENARIOS = [
+    ("full operation: orchestrated end state across all systems", sc_full_operation_end_state),
     ("clean orders entered with correct totals", sc_clean_orders_entered),
     ("bad orders never entered, escalated instead", sc_bad_orders_never_entered),
     ("delivery end state: rescheduled + confirmed with notes", sc_delivery_end_state),

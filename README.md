@@ -32,7 +32,10 @@ proposed Context versions; nothing auto-applies), **multi-tenancy**
 (customer-scoped contexts and schemas — the same PO enters for one
 customer and escalates for another), a **cache-invalidation bridge** to
 llm-gateway, and an **MCP server** (`python -m opsgraph.mcp_server`)
-exposing the agents as tools. Full Pedestal coverage accounting:
+exposing the agents as tools. An **orchestrator** runs the whole
+operation as one multi-agent product with per-customer agent rosters
+and outcome reporting — the business model, mirrored and documented
+in `docs/BUSINESS_MODEL.md`. Full Pedestal coverage accounting:
 `docs/PEDESTAL_COVERAGE_PLAN.md`.
 
 ## Run it
@@ -40,6 +43,7 @@ exposing the agents as tools. Full Pedestal coverage accounting:
 pip install -e ".[dev]"
 python demo.py                        # full run over the seed operation, with trace
 python demo_gateway.py                # joint demo: agents through the llm-gateway, live cache + invalidation
+python demo_operation.py              # the platform as sold: one orchestrated operation + a second customer's roster
 pytest -q                             # 26 tests
 python evals/run_scenarios.py         # 14 end-state scenarios, CI gate
 uvicorn opsgraph.api:app --app-dir src --port 8001

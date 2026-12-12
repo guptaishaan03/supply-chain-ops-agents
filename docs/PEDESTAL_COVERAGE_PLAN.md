@@ -67,3 +67,12 @@ A phase is done when its items are all done and CI is green.
   simulated channels, as v1 honestly labels them.
 - Anything Pedestal has not publicly described: this plan covers their
   public surface only; it does not speculate about unannounced parts.
+
+## Business-model coverage (added 2026-12-12, user request)
+
+| # | Pedestal part | Status | Evidence |
+|---|---|---|---|
+| BM1 | Multi-agent system sold as ONE platform ("Logistics Coworker"), not separate tools | COVERED | `orchestrator.py`: registry + dependency-ordered full-operation run over shared systems/context/queue; OperationReport; tests + end-state scenario (15/15) |
+| BM2 | Off-the-shelf agents, deployed per customer | COVERED | `run_operation(roster=[...])` per-customer roster; demo_operation.py runs a full roster and Northwind's documents+orders subset on the same platform |
+| BM3 | Outcomes as the sold unit (missed deliveries -20%, interactions/day) | COVERED | OperationReport.outcomes counted from audited writes (orders entered, deliveries coordinated, work orders, customs flags, escalations) |
+| BM4 | Business model itself: platform + catalogue + land-and-expand on the customer's existing systems; Context accumulation as the moat | COVERED (documented) | `docs/BUSINESS_MODEL.md` — their model from public sources (pricing explicitly not published by them, and not invented), mirrored packaging labelled as our design |
