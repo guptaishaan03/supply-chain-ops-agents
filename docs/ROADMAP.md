@@ -3,6 +3,7 @@
 The single consolidated list. Coverage accounting lives in
 docs/PEDESTAL_COVERAGE_PLAN.md; this file only tracks state.
 Updated 2026-12-13.
+Build standard: docs/IDEOLOGY.md (the five rules every session here follows).
 
 ## Done
 

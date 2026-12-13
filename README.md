@@ -42,6 +42,7 @@ flowchart TB
 (16/17 rows covered, W8 Predictions queued) ·
 [docs/BUSINESS_MODEL.md](docs/BUSINESS_MODEL.md) ·
 [docs/ROADMAP.md](docs/ROADMAP.md) (what's done, what's next) ·
+[docs/IDEOLOGY.md](docs/IDEOLOGY.md) (the build standard) ·
 sister repo: [llm-gateway](https://github.com/guptaishaan03/llm-gateway)
 
 ---
