@@ -3,8 +3,9 @@
 Two parts. Part 1 is Pedestal's model as stated on their public
 product page, engineering blog, and launch announcement (sources in
 `llm-gateway/docs/research/company-profiles/pedestal-ai.md`; read
-2026-12-09/10). Where they do not publish a detail (notably pricing),
-this document says so rather than inventing it. Part 2 is the mirror:
+2026-12-09/10; pricing funnel added from their homepage on 2026-12-13).
+Where they do not publish a detail (ongoing rates), this document says
+so rather than inventing it. Part 2 is the mirror:
 how OpsGraph + llm-gateway are packaged so the same model runs on
 this codebase — the packaging there is our design, labelled as such.
 
@@ -42,8 +43,12 @@ corrections, which is the switching cost — every month of operation
 makes the layer a better map of *their* business than anything a
 competitor could start from. Expand across workflows on the same
 layer. Funding to date: $4.7M seed led by Eclipse (launch
-announcement, PR Newswire, 2026-11-17). **Pricing is not published**
-on any page read; nothing here guesses it.
+announcement, PR Newswire, 2026-11-17). **Pricing update (2026-12-13):**
+their homepage now publishes the go-live funnel — 1 hour to pick a use
+case, a free 1-week prototype ("no cost if it's a fit for both sides"),
+and **$25K–$50K to go live in production within 1 month**. Ongoing
+(per-seat/usage) pricing is still not published anywhere read; nothing
+here guesses it.
 
 ## Part 2 — The mirror: this project's packaging (our design)
 
