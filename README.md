@@ -1,4 +1,50 @@
-# OpsGraph — perceptive ops agents for supply-chain operations
+# OpsGraph — nine agents, one operation, every write audited
+
+![OpsGraph](docs/assets/hero.webp)
+
+[![CI](https://github.com/guptaishaan03/supply-chain-ops-agents/actions/workflows/ci.yml/badge.svg)](https://github.com/guptaishaan03/supply-chain-ops-agents/actions/workflows/ci.yml)
+![tests](https://img.shields.io/badge/tests-29%20passing-brightgreen)
+![scenarios](https://img.shields.io/badge/scenarios-15%2F15%20end--state-brightgreen)
+![coverage](https://img.shields.io/badge/Pedestal%20coverage-16%2F17%20rows-blue)
+
+> An original implementation of the supply-chain ops-agent pattern —
+> agents that work **on top of** the ERP / TMS / WMS / email a company
+> already runs, resolve knowledge through a versioned **Context Layer**,
+> and route anything unusual to a human. Sold as one platform, priced on
+> outcomes — the model is documented, not vibes
+> ([docs/BUSINESS_MODEL.md](docs/BUSINESS_MODEL.md)).
+
+## One operation, run end to end
+
+| Outcome (counted from audited writes, full demo run) | Count |
+|---|---|
+| Orders entered into the ERP | 5 |
+| Deliveries coordinated (SMS / voice, route plan re-sequenced) | 5 |
+| Maintenance work orders raised | 2 |
+| Customs flags (Section 301, HTS, FDA) | 3 |
+| Analyst findings, each with a root cause | 7 |
+| Human escalations — nothing unusual is auto-decided | 9 |
+
+## How it fits together
+
+```mermaid
+flowchart TB
+    O[Orchestrator<br/>dependency-ordered run, per-customer rosters] --> A1[Documents] --> A2[Orders] --> A3[Delivery] --> A4[Labor] --> A5[Maintenance] --> A6[Customs] --> A7[Analyst] --> A8[Q&A]
+    A1 & A2 & A3 & A4 & A5 & A6 & A7 & A8 --> S[(ERP · TMS · WMS · Email<br/>simulated systems of record)]
+    A1 & A2 & A3 & A4 & A5 & A6 & A7 & A8 --> C[(Context Layer<br/>versioned rules + Logistics Graph)]
+    A1 & A2 & A3 & A4 & A5 & A6 & A7 & A8 --> Q[Human queue<br/>approvals gate every unusual write]
+    M[MCP server<br/>5 tools] --> A2
+    C -- publish event --> B[Invalidation bridge] --> G[llm-gateway<br/>entity-guarded cache]
+    A2 & A3 -. LLM calls .-> G
+```
+
+**Docs:** [docs/PEDESTAL_COVERAGE_PLAN.md](docs/PEDESTAL_COVERAGE_PLAN.md)
+(16/17 rows covered, W8 Predictions queued) ·
+[docs/BUSINESS_MODEL.md](docs/BUSINESS_MODEL.md) ·
+[docs/ROADMAP.md](docs/ROADMAP.md) (what's done, what's next) ·
+sister repo: [llm-gateway](https://github.com/guptaishaan03/llm-gateway)
+
+---
 
 An original implementation of the supply-chain ops-agent pattern: five
 agents that work **on top of** existing ERP / TMS / WMS / email systems,
@@ -44,8 +90,8 @@ pip install -e ".[dev]"
 python demo.py                        # full run over the seed operation, with trace
 python demo_gateway.py                # joint demo: agents through the llm-gateway, live cache + invalidation
 python demo_operation.py              # the platform as sold: one orchestrated operation + a second customer's roster
-pytest -q                             # 26 tests
-python evals/run_scenarios.py         # 14 end-state scenarios, CI gate
+pytest -q                             # 29 tests
+python evals/run_scenarios.py         # 15 end-state scenarios, CI gate
 uvicorn opsgraph.api:app --app-dir src --port 8001
 ```
 
