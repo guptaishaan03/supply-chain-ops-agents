@@ -39,6 +39,7 @@ class Systems:
     documents: list[dict] = field(default_factory=list)          # inbound documents (A3)
     doc_schemas: dict = field(default_factory=dict)              # per-customer schemas (A3)
     customers: list[dict] = field(default_factory=list)          # tenants (C5)
+    models: dict = field(default_factory=dict)                   # promoted prediction models (A5)
     writes: list[WriteRecord] = field(default_factory=list)
 
     def snapshot(self) -> "Systems":
@@ -107,6 +108,12 @@ class Systems:
     def update_route_plan(self, shipment_id: str, new_route: list[str], by_agent: str, context_version: str) -> None:
         self.deliveries[shipment_id]["route"] = new_route
         self.record_write("TMS", "update_route_plan", shipment_id, {"route": new_route}, by_agent, context_version)
+
+    # --- Predictions (A5) ---
+    def save_model(self, name: str, model: dict, by_agent: str, context_version: str) -> None:
+        self.models[name] = model
+        self.record_write("PREDICTIONS", "promote_model", name,
+                          {"kind": model.get("kind")}, by_agent, context_version)
 
     # --- WMS ---
     def update_shift(self, shift: str, new_staff: int, by_agent: str, context_version: str) -> None:

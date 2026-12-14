@@ -1,0 +1,5042 @@
+[
+ {
+  "id": "HST-0001",
+  "month": "2025-07",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 3.78
+ },
+ {
+  "id": "HST-0002",
+  "month": "2025-07",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 3.27
+ },
+ {
+  "id": "HST-0003",
+  "month": "2025-07",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 3.48
+ },
+ {
+  "id": "HST-0004",
+  "month": "2025-07",
+  "lane": "DEN-DAL",
+  "planned_days": 3.0,
+  "actual_days": 4.24
+ },
+ {
+  "id": "HST-0005",
+  "month": "2025-07",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 3.63
+ },
+ {
+  "id": "HST-0006",
+  "month": "2025-07",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 3.25
+ },
+ {
+  "id": "HST-0007",
+  "month": "2025-07",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 3.14
+ },
+ {
+  "id": "HST-0008",
+  "month": "2025-07",
+  "lane": "DEN-DAL",
+  "planned_days": 3.0,
+  "actual_days": 4.55
+ },
+ {
+  "id": "HST-0009",
+  "month": "2025-07",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 3.88
+ },
+ {
+  "id": "HST-0010",
+  "month": "2025-07",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 3.59
+ },
+ {
+  "id": "HST-0011",
+  "month": "2025-07",
+  "lane": "DEN-DAL",
+  "planned_days": 3.0,
+  "actual_days": 3.72
+ },
+ {
+  "id": "HST-0012",
+  "month": "2025-07",
+  "lane": "DEN-DAL",
+  "planned_days": 3.0,
+  "actual_days": 3.7
+ },
+ {
+  "id": "HST-0013",
+  "month": "2025-07",
+  "lane": "DEN-DAL",
+  "planned_days": 3.0,
+  "actual_days": 3.53
+ },
+ {
+  "id": "HST-0014",
+  "month": "2025-07",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 4.06
+ },
+ {
+  "id": "HST-0015",
+  "month": "2025-07",
+  "lane": "DEN-DAL",
+  "planned_days": 3.0,
+  "actual_days": 4.61
+ },
+ {
+  "id": "HST-0016",
+  "month": "2025-07",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 3.64
+ },
+ {
+  "id": "HST-0017",
+  "month": "2025-07",
+  "lane": "CHI-ATL",
+  "planned_days": 4.0,
+  "actual_days": 5.15
+ },
+ {
+  "id": "HST-0018",
+  "month": "2025-07",
+  "lane": "CHI-ATL",
+  "planned_days": 4.0,
+  "actual_days": 5.13
+ },
+ {
+  "id": "HST-0019",
+  "month": "2025-07",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 4.32
+ },
+ {
+  "id": "HST-0020",
+  "month": "2025-07",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 4.21
+ },
+ {
+  "id": "HST-0021",
+  "month": "2025-07",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 4.42
+ },
+ {
+  "id": "HST-0022",
+  "month": "2025-07",
+  "lane": "CHI-ATL",
+  "planned_days": 4.0,
+  "actual_days": 5.26
+ },
+ {
+  "id": "HST-0023",
+  "month": "2025-07",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 3.56
+ },
+ {
+  "id": "HST-0024",
+  "month": "2025-07",
+  "lane": "CHI-ATL",
+  "planned_days": 4.0,
+  "actual_days": 4.58
+ },
+ {
+  "id": "HST-0025",
+  "month": "2025-07",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 3.98
+ },
+ {
+  "id": "HST-0026",
+  "month": "2025-07",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 3.46
+ },
+ {
+  "id": "HST-0027",
+  "month": "2025-07",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 3.68
+ },
+ {
+  "id": "HST-0028",
+  "month": "2025-07",
+  "lane": "CHI-ATL",
+  "planned_days": 4.0,
+  "actual_days": 5.58
+ },
+ {
+  "id": "HST-0029",
+  "month": "2025-07",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 4.19
+ },
+ {
+  "id": "HST-0030",
+  "month": "2025-07",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 4.07
+ },
+ {
+  "id": "HST-0031",
+  "month": "2025-07",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 1.16
+ },
+ {
+  "id": "HST-0032",
+  "month": "2025-07",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 0.87
+ },
+ {
+  "id": "HST-0033",
+  "month": "2025-07",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 0.96
+ },
+ {
+  "id": "HST-0034",
+  "month": "2025-07",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 1.18
+ },
+ {
+  "id": "HST-0035",
+  "month": "2025-07",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 1.58
+ },
+ {
+  "id": "HST-0036",
+  "month": "2025-07",
+  "lane": "SEA-PDX",
+  "planned_days": 2.0,
+  "actual_days": 2.03
+ },
+ {
+  "id": "HST-0037",
+  "month": "2025-07",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 1.25
+ },
+ {
+  "id": "HST-0038",
+  "month": "2025-07",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 0.68
+ },
+ {
+  "id": "HST-0039",
+  "month": "2025-07",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 1.02
+ },
+ {
+  "id": "HST-0040",
+  "month": "2025-07",
+  "lane": "SEA-PDX",
+  "planned_days": 2.0,
+  "actual_days": 1.69
+ },
+ {
+  "id": "HST-0041",
+  "month": "2025-07",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 1.36
+ },
+ {
+  "id": "HST-0042",
+  "month": "2025-07",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 1.27
+ },
+ {
+  "id": "HST-0043",
+  "month": "2025-07",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 1.15
+ },
+ {
+  "id": "HST-0044",
+  "month": "2025-07",
+  "lane": "SEA-PDX",
+  "planned_days": 2.0,
+  "actual_days": 2.06
+ },
+ {
+  "id": "HST-0045",
+  "month": "2025-07",
+  "lane": "SEA-PDX",
+  "planned_days": 2.0,
+  "actual_days": 2.01
+ },
+ {
+  "id": "HST-0046",
+  "month": "2025-07",
+  "lane": "MIA-ORL",
+  "planned_days": 2.0,
+  "actual_days": 3.09
+ },
+ {
+  "id": "HST-0047",
+  "month": "2025-07",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 1.51
+ },
+ {
+  "id": "HST-0048",
+  "month": "2025-07",
+  "lane": "MIA-ORL",
+  "planned_days": 2.0,
+  "actual_days": 2.99
+ },
+ {
+  "id": "HST-0049",
+  "month": "2025-07",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 2.04
+ },
+ {
+  "id": "HST-0050",
+  "month": "2025-07",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 1.66
+ },
+ {
+  "id": "HST-0051",
+  "month": "2025-07",
+  "lane": "MIA-ORL",
+  "planned_days": 2.0,
+  "actual_days": 2.7
+ },
+ {
+  "id": "HST-0052",
+  "month": "2025-07",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 1.69
+ },
+ {
+  "id": "HST-0053",
+  "month": "2025-07",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 1.57
+ },
+ {
+  "id": "HST-0054",
+  "month": "2025-07",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 1.2
+ },
+ {
+  "id": "HST-0055",
+  "month": "2025-07",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 1.8
+ },
+ {
+  "id": "HST-0056",
+  "month": "2025-07",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 1.95
+ },
+ {
+  "id": "HST-0057",
+  "month": "2025-07",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 1.94
+ },
+ {
+  "id": "HST-0058",
+  "month": "2025-07",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 0.88
+ },
+ {
+  "id": "HST-0059",
+  "month": "2025-07",
+  "lane": "MIA-ORL",
+  "planned_days": 2.0,
+  "actual_days": 2.28
+ },
+ {
+  "id": "HST-0060",
+  "month": "2025-07",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 1.79
+ },
+ {
+  "id": "HST-0061",
+  "month": "2025-08",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 3.55
+ },
+ {
+  "id": "HST-0062",
+  "month": "2025-08",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 3.6
+ },
+ {
+  "id": "HST-0063",
+  "month": "2025-08",
+  "lane": "DEN-DAL",
+  "planned_days": 3.0,
+  "actual_days": 4.45
+ },
+ {
+  "id": "HST-0064",
+  "month": "2025-08",
+  "lane": "DEN-DAL",
+  "planned_days": 3.0,
+  "actual_days": 4.86
+ },
+ {
+  "id": "HST-0065",
+  "month": "2025-08",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 3.4
+ },
+ {
+  "id": "HST-0066",
+  "month": "2025-08",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 3.44
+ },
+ {
+  "id": "HST-0067",
+  "month": "2025-08",
+  "lane": "DEN-DAL",
+  "planned_days": 3.0,
+  "actual_days": 4.05
+ },
+ {
+  "id": "HST-0068",
+  "month": "2025-08",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 3.78
+ },
+ {
+  "id": "HST-0069",
+  "month": "2025-08",
+  "lane": "DEN-DAL",
+  "planned_days": 3.0,
+  "actual_days": 5.02
+ },
+ {
+  "id": "HST-0070",
+  "month": "2025-08",
+  "lane": "DEN-DAL",
+  "planned_days": 3.0,
+  "actual_days": 3.64
+ },
+ {
+  "id": "HST-0071",
+  "month": "2025-08",
+  "lane": "DEN-DAL",
+  "planned_days": 3.0,
+  "actual_days": 4.37
+ },
+ {
+  "id": "HST-0072",
+  "month": "2025-08",
+  "lane": "DEN-DAL",
+  "planned_days": 3.0,
+  "actual_days": 3.96
+ },
+ {
+  "id": "HST-0073",
+  "month": "2025-08",
+  "lane": "DEN-DAL",
+  "planned_days": 3.0,
+  "actual_days": 4.09
+ },
+ {
+  "id": "HST-0074",
+  "month": "2025-08",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 3.65
+ },
+ {
+  "id": "HST-0075",
+  "month": "2025-08",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 3.3
+ },
+ {
+  "id": "HST-0076",
+  "month": "2025-08",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 3.79
+ },
+ {
+  "id": "HST-0077",
+  "month": "2025-08",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 3.72
+ },
+ {
+  "id": "HST-0078",
+  "month": "2025-08",
+  "lane": "CHI-ATL",
+  "planned_days": 4.0,
+  "actual_days": 4.97
+ },
+ {
+  "id": "HST-0079",
+  "month": "2025-08",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 4.31
+ },
+ {
+  "id": "HST-0080",
+  "month": "2025-08",
+  "lane": "CHI-ATL",
+  "planned_days": 4.0,
+  "actual_days": 5.21
+ },
+ {
+  "id": "HST-0081",
+  "month": "2025-08",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 4.42
+ },
+ {
+  "id": "HST-0082",
+  "month": "2025-08",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 3.73
+ },
+ {
+  "id": "HST-0083",
+  "month": "2025-08",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 3.73
+ },
+ {
+  "id": "HST-0084",
+  "month": "2025-08",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 3.75
+ },
+ {
+  "id": "HST-0085",
+  "month": "2025-08",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 3.54
+ },
+ {
+  "id": "HST-0086",
+  "month": "2025-08",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 3.63
+ },
+ {
+  "id": "HST-0087",
+  "month": "2025-08",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 4.35
+ },
+ {
+  "id": "HST-0088",
+  "month": "2025-08",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 3.88
+ },
+ {
+  "id": "HST-0089",
+  "month": "2025-08",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 4.06
+ },
+ {
+  "id": "HST-0090",
+  "month": "2025-08",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 4.0
+ },
+ {
+  "id": "HST-0091",
+  "month": "2025-08",
+  "lane": "SEA-PDX",
+  "planned_days": 2.0,
+  "actual_days": 2.13
+ },
+ {
+  "id": "HST-0092",
+  "month": "2025-08",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 1.95
+ },
+ {
+  "id": "HST-0093",
+  "month": "2025-08",
+  "lane": "SEA-PDX",
+  "planned_days": 2.0,
+  "actual_days": 3.17
+ },
+ {
+  "id": "HST-0094",
+  "month": "2025-08",
+  "lane": "SEA-PDX",
+  "planned_days": 2.0,
+  "actual_days": 2.34
+ },
+ {
+  "id": "HST-0095",
+  "month": "2025-08",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 1.5
+ },
+ {
+  "id": "HST-0096",
+  "month": "2025-08",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 1.6
+ },
+ {
+  "id": "HST-0097",
+  "month": "2025-08",
+  "lane": "SEA-PDX",
+  "planned_days": 2.0,
+  "actual_days": 2.03
+ },
+ {
+  "id": "HST-0098",
+  "month": "2025-08",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 1.75
+ },
+ {
+  "id": "HST-0099",
+  "month": "2025-08",
+  "lane": "SEA-PDX",
+  "planned_days": 2.0,
+  "actual_days": 2.47
+ },
+ {
+  "id": "HST-0100",
+  "month": "2025-08",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 0.8
+ },
+ {
+  "id": "HST-0101",
+  "month": "2025-08",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 1.27
+ },
+ {
+  "id": "HST-0102",
+  "month": "2025-08",
+  "lane": "SEA-PDX",
+  "planned_days": 2.0,
+  "actual_days": 1.71
+ },
+ {
+  "id": "HST-0103",
+  "month": "2025-08",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 0.84
+ },
+ {
+  "id": "HST-0104",
+  "month": "2025-08",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 0.78
+ },
+ {
+  "id": "HST-0105",
+  "month": "2025-08",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 1.47
+ },
+ {
+  "id": "HST-0106",
+  "month": "2025-08",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 1.0
+ },
+ {
+  "id": "HST-0107",
+  "month": "2025-08",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 1.23
+ },
+ {
+  "id": "HST-0108",
+  "month": "2025-08",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 1.56
+ },
+ {
+  "id": "HST-0109",
+  "month": "2025-08",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 1.71
+ },
+ {
+  "id": "HST-0110",
+  "month": "2025-08",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 1.16
+ },
+ {
+  "id": "HST-0111",
+  "month": "2025-08",
+  "lane": "MIA-ORL",
+  "planned_days": 2.0,
+  "actual_days": 2.31
+ },
+ {
+  "id": "HST-0112",
+  "month": "2025-08",
+  "lane": "MIA-ORL",
+  "planned_days": 2.0,
+  "actual_days": 2.37
+ },
+ {
+  "id": "HST-0113",
+  "month": "2025-08",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 1.97
+ },
+ {
+  "id": "HST-0114",
+  "month": "2025-08",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 1.49
+ },
+ {
+  "id": "HST-0115",
+  "month": "2025-08",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 1.64
+ },
+ {
+  "id": "HST-0116",
+  "month": "2025-08",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 1.86
+ },
+ {
+  "id": "HST-0117",
+  "month": "2025-08",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 0.99
+ },
+ {
+  "id": "HST-0118",
+  "month": "2025-08",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 1.0
+ },
+ {
+  "id": "HST-0119",
+  "month": "2025-08",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 1.91
+ },
+ {
+  "id": "HST-0120",
+  "month": "2025-08",
+  "lane": "MIA-ORL",
+  "planned_days": 2.0,
+  "actual_days": 2.4
+ },
+ {
+  "id": "HST-0121",
+  "month": "2025-09",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 3.5
+ },
+ {
+  "id": "HST-0122",
+  "month": "2025-09",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 3.23
+ },
+ {
+  "id": "HST-0123",
+  "month": "2025-09",
+  "lane": "DEN-DAL",
+  "planned_days": 3.0,
+  "actual_days": 4.4
+ },
+ {
+  "id": "HST-0124",
+  "month": "2025-09",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 2.94
+ },
+ {
+  "id": "HST-0125",
+  "month": "2025-09",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 3.49
+ },
+ {
+  "id": "HST-0126",
+  "month": "2025-09",
+  "lane": "DEN-DAL",
+  "planned_days": 3.0,
+  "actual_days": 4.05
+ },
+ {
+  "id": "HST-0127",
+  "month": "2025-09",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 2.76
+ },
+ {
+  "id": "HST-0128",
+  "month": "2025-09",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 3.55
+ },
+ {
+  "id": "HST-0129",
+  "month": "2025-09",
+  "lane": "DEN-DAL",
+  "planned_days": 3.0,
+  "actual_days": 5.08
+ },
+ {
+  "id": "HST-0130",
+  "month": "2025-09",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 4.46
+ },
+ {
+  "id": "HST-0131",
+  "month": "2025-09",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 3.02
+ },
+ {
+  "id": "HST-0132",
+  "month": "2025-09",
+  "lane": "DEN-DAL",
+  "planned_days": 3.0,
+  "actual_days": 4.16
+ },
+ {
+  "id": "HST-0133",
+  "month": "2025-09",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 2.99
+ },
+ {
+  "id": "HST-0134",
+  "month": "2025-09",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 3.05
+ },
+ {
+  "id": "HST-0135",
+  "month": "2025-09",
+  "lane": "DEN-DAL",
+  "planned_days": 3.0,
+  "actual_days": 4.62
+ },
+ {
+  "id": "HST-0136",
+  "month": "2025-09",
+  "lane": "CHI-ATL",
+  "planned_days": 4.0,
+  "actual_days": 4.81
+ },
+ {
+  "id": "HST-0137",
+  "month": "2025-09",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 4.61
+ },
+ {
+  "id": "HST-0138",
+  "month": "2025-09",
+  "lane": "CHI-ATL",
+  "planned_days": 4.0,
+  "actual_days": 5.0
+ },
+ {
+  "id": "HST-0139",
+  "month": "2025-09",
+  "lane": "CHI-ATL",
+  "planned_days": 4.0,
+  "actual_days": 5.43
+ },
+ {
+  "id": "HST-0140",
+  "month": "2025-09",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 4.3
+ },
+ {
+  "id": "HST-0141",
+  "month": "2025-09",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 4.16
+ },
+ {
+  "id": "HST-0142",
+  "month": "2025-09",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 3.88
+ },
+ {
+  "id": "HST-0143",
+  "month": "2025-09",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 3.9
+ },
+ {
+  "id": "HST-0144",
+  "month": "2025-09",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 4.23
+ },
+ {
+  "id": "HST-0145",
+  "month": "2025-09",
+  "lane": "CHI-ATL",
+  "planned_days": 4.0,
+  "actual_days": 4.67
+ },
+ {
+  "id": "HST-0146",
+  "month": "2025-09",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 4.35
+ },
+ {
+  "id": "HST-0147",
+  "month": "2025-09",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 4.22
+ },
+ {
+  "id": "HST-0148",
+  "month": "2025-09",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 3.7
+ },
+ {
+  "id": "HST-0149",
+  "month": "2025-09",
+  "lane": "CHI-ATL",
+  "planned_days": 4.0,
+  "actual_days": 4.15
+ },
+ {
+  "id": "HST-0150",
+  "month": "2025-09",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 3.47
+ },
+ {
+  "id": "HST-0151",
+  "month": "2025-09",
+  "lane": "SEA-PDX",
+  "planned_days": 2.0,
+  "actual_days": 2.36
+ },
+ {
+  "id": "HST-0152",
+  "month": "2025-09",
+  "lane": "SEA-PDX",
+  "planned_days": 2.0,
+  "actual_days": 2.37
+ },
+ {
+  "id": "HST-0153",
+  "month": "2025-09",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 1.68
+ },
+ {
+  "id": "HST-0154",
+  "month": "2025-09",
+  "lane": "SEA-PDX",
+  "planned_days": 2.0,
+  "actual_days": 1.7
+ },
+ {
+  "id": "HST-0155",
+  "month": "2025-09",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 1.24
+ },
+ {
+  "id": "HST-0156",
+  "month": "2025-09",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 0.98
+ },
+ {
+  "id": "HST-0157",
+  "month": "2025-09",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 1.05
+ },
+ {
+  "id": "HST-0158",
+  "month": "2025-09",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 1.06
+ },
+ {
+  "id": "HST-0159",
+  "month": "2025-09",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 1.0
+ },
+ {
+  "id": "HST-0160",
+  "month": "2025-09",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 0.75
+ },
+ {
+  "id": "HST-0161",
+  "month": "2025-09",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 1.3
+ },
+ {
+  "id": "HST-0162",
+  "month": "2025-09",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 1.11
+ },
+ {
+  "id": "HST-0163",
+  "month": "2025-09",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 1.38
+ },
+ {
+  "id": "HST-0164",
+  "month": "2025-09",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 1.25
+ },
+ {
+  "id": "HST-0165",
+  "month": "2025-09",
+  "lane": "SEA-PDX",
+  "planned_days": 2.0,
+  "actual_days": 3.03
+ },
+ {
+  "id": "HST-0166",
+  "month": "2025-09",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 1.75
+ },
+ {
+  "id": "HST-0167",
+  "month": "2025-09",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 1.11
+ },
+ {
+  "id": "HST-0168",
+  "month": "2025-09",
+  "lane": "MIA-ORL",
+  "planned_days": 2.0,
+  "actual_days": 3.56
+ },
+ {
+  "id": "HST-0169",
+  "month": "2025-09",
+  "lane": "MIA-ORL",
+  "planned_days": 2.0,
+  "actual_days": 2.7
+ },
+ {
+  "id": "HST-0170",
+  "month": "2025-09",
+  "lane": "MIA-ORL",
+  "planned_days": 2.0,
+  "actual_days": 2.91
+ },
+ {
+  "id": "HST-0171",
+  "month": "2025-09",
+  "lane": "MIA-ORL",
+  "planned_days": 2.0,
+  "actual_days": 2.77
+ },
+ {
+  "id": "HST-0172",
+  "month": "2025-09",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 1.15
+ },
+ {
+  "id": "HST-0173",
+  "month": "2025-09",
+  "lane": "MIA-ORL",
+  "planned_days": 2.0,
+  "actual_days": 1.79
+ },
+ {
+  "id": "HST-0174",
+  "month": "2025-09",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 1.48
+ },
+ {
+  "id": "HST-0175",
+  "month": "2025-09",
+  "lane": "MIA-ORL",
+  "planned_days": 2.0,
+  "actual_days": 2.81
+ },
+ {
+  "id": "HST-0176",
+  "month": "2025-09",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 1.43
+ },
+ {
+  "id": "HST-0177",
+  "month": "2025-09",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 1.25
+ },
+ {
+  "id": "HST-0178",
+  "month": "2025-09",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 1.8
+ },
+ {
+  "id": "HST-0179",
+  "month": "2025-09",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 1.4
+ },
+ {
+  "id": "HST-0180",
+  "month": "2025-09",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 1.23
+ },
+ {
+  "id": "HST-0181",
+  "month": "2025-10",
+  "lane": "DEN-DAL",
+  "planned_days": 3.0,
+  "actual_days": 4.33
+ },
+ {
+  "id": "HST-0182",
+  "month": "2025-10",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 3.59
+ },
+ {
+  "id": "HST-0183",
+  "month": "2025-10",
+  "lane": "DEN-DAL",
+  "planned_days": 3.0,
+  "actual_days": 4.16
+ },
+ {
+  "id": "HST-0184",
+  "month": "2025-10",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 3.1
+ },
+ {
+  "id": "HST-0185",
+  "month": "2025-10",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 3.68
+ },
+ {
+  "id": "HST-0186",
+  "month": "2025-10",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 3.34
+ },
+ {
+  "id": "HST-0187",
+  "month": "2025-10",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 3.58
+ },
+ {
+  "id": "HST-0188",
+  "month": "2025-10",
+  "lane": "DEN-DAL",
+  "planned_days": 3.0,
+  "actual_days": 4.24
+ },
+ {
+  "id": "HST-0189",
+  "month": "2025-10",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 3.62
+ },
+ {
+  "id": "HST-0190",
+  "month": "2025-10",
+  "lane": "DEN-DAL",
+  "planned_days": 3.0,
+  "actual_days": 4.76
+ },
+ {
+  "id": "HST-0191",
+  "month": "2025-10",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 3.26
+ },
+ {
+  "id": "HST-0192",
+  "month": "2025-10",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 3.62
+ },
+ {
+  "id": "HST-0193",
+  "month": "2025-10",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 3.39
+ },
+ {
+  "id": "HST-0194",
+  "month": "2025-10",
+  "lane": "DEN-DAL",
+  "planned_days": 3.0,
+  "actual_days": 4.32
+ },
+ {
+  "id": "HST-0195",
+  "month": "2025-10",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 3.33
+ },
+ {
+  "id": "HST-0196",
+  "month": "2025-10",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 3.93
+ },
+ {
+  "id": "HST-0197",
+  "month": "2025-10",
+  "lane": "CHI-ATL",
+  "planned_days": 4.0,
+  "actual_days": 4.56
+ },
+ {
+  "id": "HST-0198",
+  "month": "2025-10",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 3.56
+ },
+ {
+  "id": "HST-0199",
+  "month": "2025-10",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 4.6
+ },
+ {
+  "id": "HST-0200",
+  "month": "2025-10",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 3.83
+ },
+ {
+  "id": "HST-0201",
+  "month": "2025-10",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 3.89
+ },
+ {
+  "id": "HST-0202",
+  "month": "2025-10",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 4.01
+ },
+ {
+  "id": "HST-0203",
+  "month": "2025-10",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 3.93
+ },
+ {
+  "id": "HST-0204",
+  "month": "2025-10",
+  "lane": "CHI-ATL",
+  "planned_days": 4.0,
+  "actual_days": 4.16
+ },
+ {
+  "id": "HST-0205",
+  "month": "2025-10",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 3.49
+ },
+ {
+  "id": "HST-0206",
+  "month": "2025-10",
+  "lane": "CHI-ATL",
+  "planned_days": 4.0,
+  "actual_days": 5.18
+ },
+ {
+  "id": "HST-0207",
+  "month": "2025-10",
+  "lane": "CHI-ATL",
+  "planned_days": 4.0,
+  "actual_days": 4.54
+ },
+ {
+  "id": "HST-0208",
+  "month": "2025-10",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 3.91
+ },
+ {
+  "id": "HST-0209",
+  "month": "2025-10",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 3.98
+ },
+ {
+  "id": "HST-0210",
+  "month": "2025-10",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 3.66
+ },
+ {
+  "id": "HST-0211",
+  "month": "2025-10",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 1.73
+ },
+ {
+  "id": "HST-0212",
+  "month": "2025-10",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 0.99
+ },
+ {
+  "id": "HST-0213",
+  "month": "2025-10",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 0.98
+ },
+ {
+  "id": "HST-0214",
+  "month": "2025-10",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 1.02
+ },
+ {
+  "id": "HST-0215",
+  "month": "2025-10",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 0.85
+ },
+ {
+  "id": "HST-0216",
+  "month": "2025-10",
+  "lane": "SEA-PDX",
+  "planned_days": 2.0,
+  "actual_days": 2.3
+ },
+ {
+  "id": "HST-0217",
+  "month": "2025-10",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 1.48
+ },
+ {
+  "id": "HST-0218",
+  "month": "2025-10",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 1.06
+ },
+ {
+  "id": "HST-0219",
+  "month": "2025-10",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 0.91
+ },
+ {
+  "id": "HST-0220",
+  "month": "2025-10",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 1.15
+ },
+ {
+  "id": "HST-0221",
+  "month": "2025-10",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 1.18
+ },
+ {
+  "id": "HST-0222",
+  "month": "2025-10",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 1.45
+ },
+ {
+  "id": "HST-0223",
+  "month": "2025-10",
+  "lane": "SEA-PDX",
+  "planned_days": 2.0,
+  "actual_days": 1.97
+ },
+ {
+  "id": "HST-0224",
+  "month": "2025-10",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 1.84
+ },
+ {
+  "id": "HST-0225",
+  "month": "2025-10",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 0.95
+ },
+ {
+  "id": "HST-0226",
+  "month": "2025-10",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 1.6
+ },
+ {
+  "id": "HST-0227",
+  "month": "2025-10",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 1.71
+ },
+ {
+  "id": "HST-0228",
+  "month": "2025-10",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 1.6
+ },
+ {
+  "id": "HST-0229",
+  "month": "2025-10",
+  "lane": "MIA-ORL",
+  "planned_days": 2.0,
+  "actual_days": 1.5
+ },
+ {
+  "id": "HST-0230",
+  "month": "2025-10",
+  "lane": "MIA-ORL",
+  "planned_days": 2.0,
+  "actual_days": 2.56
+ },
+ {
+  "id": "HST-0231",
+  "month": "2025-10",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 1.61
+ },
+ {
+  "id": "HST-0232",
+  "month": "2025-10",
+  "lane": "MIA-ORL",
+  "planned_days": 2.0,
+  "actual_days": 3.04
+ },
+ {
+  "id": "HST-0233",
+  "month": "2025-10",
+  "lane": "MIA-ORL",
+  "planned_days": 2.0,
+  "actual_days": 2.17
+ },
+ {
+  "id": "HST-0234",
+  "month": "2025-10",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 1.79
+ },
+ {
+  "id": "HST-0235",
+  "month": "2025-10",
+  "lane": "MIA-ORL",
+  "planned_days": 2.0,
+  "actual_days": 2.5
+ },
+ {
+  "id": "HST-0236",
+  "month": "2025-10",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 1.86
+ },
+ {
+  "id": "HST-0237",
+  "month": "2025-10",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 1.86
+ },
+ {
+  "id": "HST-0238",
+  "month": "2025-10",
+  "lane": "MIA-ORL",
+  "planned_days": 2.0,
+  "actual_days": 3.38
+ },
+ {
+  "id": "HST-0239",
+  "month": "2025-10",
+  "lane": "MIA-ORL",
+  "planned_days": 2.0,
+  "actual_days": 3.37
+ },
+ {
+  "id": "HST-0240",
+  "month": "2025-10",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 2.53
+ },
+ {
+  "id": "HST-0241",
+  "month": "2025-11",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 3.96
+ },
+ {
+  "id": "HST-0242",
+  "month": "2025-11",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 3.45
+ },
+ {
+  "id": "HST-0243",
+  "month": "2025-11",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 3.49
+ },
+ {
+  "id": "HST-0244",
+  "month": "2025-11",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 3.54
+ },
+ {
+  "id": "HST-0245",
+  "month": "2025-11",
+  "lane": "DEN-DAL",
+  "planned_days": 3.0,
+  "actual_days": 4.24
+ },
+ {
+  "id": "HST-0246",
+  "month": "2025-11",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 3.11
+ },
+ {
+  "id": "HST-0247",
+  "month": "2025-11",
+  "lane": "DEN-DAL",
+  "planned_days": 3.0,
+  "actual_days": 4.28
+ },
+ {
+  "id": "HST-0248",
+  "month": "2025-11",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 3.83
+ },
+ {
+  "id": "HST-0249",
+  "month": "2025-11",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 3.11
+ },
+ {
+  "id": "HST-0250",
+  "month": "2025-11",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 3.5
+ },
+ {
+  "id": "HST-0251",
+  "month": "2025-11",
+  "lane": "DEN-DAL",
+  "planned_days": 3.0,
+  "actual_days": 4.35
+ },
+ {
+  "id": "HST-0252",
+  "month": "2025-11",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 3.49
+ },
+ {
+  "id": "HST-0253",
+  "month": "2025-11",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 3.39
+ },
+ {
+  "id": "HST-0254",
+  "month": "2025-11",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 3.41
+ },
+ {
+  "id": "HST-0255",
+  "month": "2025-11",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 2.93
+ },
+ {
+  "id": "HST-0256",
+  "month": "2025-11",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 3.98
+ },
+ {
+  "id": "HST-0257",
+  "month": "2025-11",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 3.86
+ },
+ {
+  "id": "HST-0258",
+  "month": "2025-11",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 3.9
+ },
+ {
+  "id": "HST-0259",
+  "month": "2025-11",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 4.23
+ },
+ {
+  "id": "HST-0260",
+  "month": "2025-11",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 4.32
+ },
+ {
+  "id": "HST-0261",
+  "month": "2025-11",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 3.73
+ },
+ {
+  "id": "HST-0262",
+  "month": "2025-11",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 4.44
+ },
+ {
+  "id": "HST-0263",
+  "month": "2025-11",
+  "lane": "CHI-ATL",
+  "planned_days": 4.0,
+  "actual_days": 5.66
+ },
+ {
+  "id": "HST-0264",
+  "month": "2025-11",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 3.69
+ },
+ {
+  "id": "HST-0265",
+  "month": "2025-11",
+  "lane": "CHI-ATL",
+  "planned_days": 4.0,
+  "actual_days": 5.45
+ },
+ {
+  "id": "HST-0266",
+  "month": "2025-11",
+  "lane": "CHI-ATL",
+  "planned_days": 4.0,
+  "actual_days": 4.46
+ },
+ {
+  "id": "HST-0267",
+  "month": "2025-11",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 3.96
+ },
+ {
+  "id": "HST-0268",
+  "month": "2025-11",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 3.26
+ },
+ {
+  "id": "HST-0269",
+  "month": "2025-11",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 3.78
+ },
+ {
+  "id": "HST-0270",
+  "month": "2025-11",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 4.44
+ },
+ {
+  "id": "HST-0271",
+  "month": "2025-11",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 1.49
+ },
+ {
+  "id": "HST-0272",
+  "month": "2025-11",
+  "lane": "SEA-PDX",
+  "planned_days": 2.0,
+  "actual_days": 1.64
+ },
+ {
+  "id": "HST-0273",
+  "month": "2025-11",
+  "lane": "SEA-PDX",
+  "planned_days": 2.0,
+  "actual_days": 1.64
+ },
+ {
+  "id": "HST-0274",
+  "month": "2025-11",
+  "lane": "SEA-PDX",
+  "planned_days": 2.0,
+  "actual_days": 2.47
+ },
+ {
+  "id": "HST-0275",
+  "month": "2025-11",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 1.76
+ },
+ {
+  "id": "HST-0276",
+  "month": "2025-11",
+  "lane": "SEA-PDX",
+  "planned_days": 2.0,
+  "actual_days": 1.84
+ },
+ {
+  "id": "HST-0277",
+  "month": "2025-11",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 1.44
+ },
+ {
+  "id": "HST-0278",
+  "month": "2025-11",
+  "lane": "SEA-PDX",
+  "planned_days": 2.0,
+  "actual_days": 1.73
+ },
+ {
+  "id": "HST-0279",
+  "month": "2025-11",
+  "lane": "SEA-PDX",
+  "planned_days": 2.0,
+  "actual_days": 2.75
+ },
+ {
+  "id": "HST-0280",
+  "month": "2025-11",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 1.04
+ },
+ {
+  "id": "HST-0281",
+  "month": "2025-11",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 1.75
+ },
+ {
+  "id": "HST-0282",
+  "month": "2025-11",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 1.35
+ },
+ {
+  "id": "HST-0283",
+  "month": "2025-11",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 1.46
+ },
+ {
+  "id": "HST-0284",
+  "month": "2025-11",
+  "lane": "SEA-PDX",
+  "planned_days": 2.0,
+  "actual_days": 1.76
+ },
+ {
+  "id": "HST-0285",
+  "month": "2025-11",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 0.78
+ },
+ {
+  "id": "HST-0286",
+  "month": "2025-11",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 1.17
+ },
+ {
+  "id": "HST-0287",
+  "month": "2025-11",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 2.31
+ },
+ {
+  "id": "HST-0288",
+  "month": "2025-11",
+  "lane": "MIA-ORL",
+  "planned_days": 2.0,
+  "actual_days": 2.61
+ },
+ {
+  "id": "HST-0289",
+  "month": "2025-11",
+  "lane": "MIA-ORL",
+  "planned_days": 2.0,
+  "actual_days": 2.74
+ },
+ {
+  "id": "HST-0290",
+  "month": "2025-11",
+  "lane": "MIA-ORL",
+  "planned_days": 2.0,
+  "actual_days": 2.49
+ },
+ {
+  "id": "HST-0291",
+  "month": "2025-11",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 1.59
+ },
+ {
+  "id": "HST-0292",
+  "month": "2025-11",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 1.15
+ },
+ {
+  "id": "HST-0293",
+  "month": "2025-11",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 1.66
+ },
+ {
+  "id": "HST-0294",
+  "month": "2025-11",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 2.27
+ },
+ {
+  "id": "HST-0295",
+  "month": "2025-11",
+  "lane": "MIA-ORL",
+  "planned_days": 2.0,
+  "actual_days": 2.34
+ },
+ {
+  "id": "HST-0296",
+  "month": "2025-11",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 1.24
+ },
+ {
+  "id": "HST-0297",
+  "month": "2025-11",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 1.0
+ },
+ {
+  "id": "HST-0298",
+  "month": "2025-11",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 1.68
+ },
+ {
+  "id": "HST-0299",
+  "month": "2025-11",
+  "lane": "MIA-ORL",
+  "planned_days": 2.0,
+  "actual_days": 2.42
+ },
+ {
+  "id": "HST-0300",
+  "month": "2025-11",
+  "lane": "MIA-ORL",
+  "planned_days": 2.0,
+  "actual_days": 2.4
+ },
+ {
+  "id": "HST-0301",
+  "month": "2025-12",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 3.61
+ },
+ {
+  "id": "HST-0302",
+  "month": "2025-12",
+  "lane": "DEN-DAL",
+  "planned_days": 3.0,
+  "actual_days": 5.41
+ },
+ {
+  "id": "HST-0303",
+  "month": "2025-12",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 3.75
+ },
+ {
+  "id": "HST-0304",
+  "month": "2025-12",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 3.75
+ },
+ {
+  "id": "HST-0305",
+  "month": "2025-12",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 2.83
+ },
+ {
+  "id": "HST-0306",
+  "month": "2025-12",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 4.0
+ },
+ {
+  "id": "HST-0307",
+  "month": "2025-12",
+  "lane": "DEN-DAL",
+  "planned_days": 3.0,
+  "actual_days": 4.99
+ },
+ {
+  "id": "HST-0308",
+  "month": "2025-12",
+  "lane": "DEN-DAL",
+  "planned_days": 3.0,
+  "actual_days": 5.35
+ },
+ {
+  "id": "HST-0309",
+  "month": "2025-12",
+  "lane": "DEN-DAL",
+  "planned_days": 3.0,
+  "actual_days": 4.8
+ },
+ {
+  "id": "HST-0310",
+  "month": "2025-12",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 4.34
+ },
+ {
+  "id": "HST-0311",
+  "month": "2025-12",
+  "lane": "DEN-DAL",
+  "planned_days": 3.0,
+  "actual_days": 5.25
+ },
+ {
+  "id": "HST-0312",
+  "month": "2025-12",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 4.95
+ },
+ {
+  "id": "HST-0313",
+  "month": "2025-12",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 3.86
+ },
+ {
+  "id": "HST-0314",
+  "month": "2025-12",
+  "lane": "DEN-DAL",
+  "planned_days": 3.0,
+  "actual_days": 5.05
+ },
+ {
+  "id": "HST-0315",
+  "month": "2025-12",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 4.3
+ },
+ {
+  "id": "HST-0316",
+  "month": "2025-12",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 4.39
+ },
+ {
+  "id": "HST-0317",
+  "month": "2025-12",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 4.21
+ },
+ {
+  "id": "HST-0318",
+  "month": "2025-12",
+  "lane": "CHI-ATL",
+  "planned_days": 4.0,
+  "actual_days": 5.29
+ },
+ {
+  "id": "HST-0319",
+  "month": "2025-12",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 4.6
+ },
+ {
+  "id": "HST-0320",
+  "month": "2025-12",
+  "lane": "CHI-ATL",
+  "planned_days": 4.0,
+  "actual_days": 5.34
+ },
+ {
+  "id": "HST-0321",
+  "month": "2025-12",
+  "lane": "CHI-ATL",
+  "planned_days": 4.0,
+  "actual_days": 5.36
+ },
+ {
+  "id": "HST-0322",
+  "month": "2025-12",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 4.59
+ },
+ {
+  "id": "HST-0323",
+  "month": "2025-12",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 3.58
+ },
+ {
+  "id": "HST-0324",
+  "month": "2025-12",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 4.41
+ },
+ {
+  "id": "HST-0325",
+  "month": "2025-12",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 4.93
+ },
+ {
+  "id": "HST-0326",
+  "month": "2025-12",
+  "lane": "CHI-ATL",
+  "planned_days": 4.0,
+  "actual_days": 6.22
+ },
+ {
+  "id": "HST-0327",
+  "month": "2025-12",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 3.87
+ },
+ {
+  "id": "HST-0328",
+  "month": "2025-12",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 4.76
+ },
+ {
+  "id": "HST-0329",
+  "month": "2025-12",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 4.26
+ },
+ {
+  "id": "HST-0330",
+  "month": "2025-12",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 4.54
+ },
+ {
+  "id": "HST-0331",
+  "month": "2025-12",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 1.54
+ },
+ {
+  "id": "HST-0332",
+  "month": "2025-12",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 2.02
+ },
+ {
+  "id": "HST-0333",
+  "month": "2025-12",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 1.95
+ },
+ {
+  "id": "HST-0334",
+  "month": "2025-12",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 1.6
+ },
+ {
+  "id": "HST-0335",
+  "month": "2025-12",
+  "lane": "SEA-PDX",
+  "planned_days": 2.0,
+  "actual_days": 2.6
+ },
+ {
+  "id": "HST-0336",
+  "month": "2025-12",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 2.07
+ },
+ {
+  "id": "HST-0337",
+  "month": "2025-12",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 2.23
+ },
+ {
+  "id": "HST-0338",
+  "month": "2025-12",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 1.7
+ },
+ {
+  "id": "HST-0339",
+  "month": "2025-12",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 1.73
+ },
+ {
+  "id": "HST-0340",
+  "month": "2025-12",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 0.92
+ },
+ {
+  "id": "HST-0341",
+  "month": "2025-12",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 2.26
+ },
+ {
+  "id": "HST-0342",
+  "month": "2025-12",
+  "lane": "SEA-PDX",
+  "planned_days": 2.0,
+  "actual_days": 2.89
+ },
+ {
+  "id": "HST-0343",
+  "month": "2025-12",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 1.7
+ },
+ {
+  "id": "HST-0344",
+  "month": "2025-12",
+  "lane": "SEA-PDX",
+  "planned_days": 2.0,
+  "actual_days": 3.01
+ },
+ {
+  "id": "HST-0345",
+  "month": "2025-12",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 1.84
+ },
+ {
+  "id": "HST-0346",
+  "month": "2025-12",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 2.46
+ },
+ {
+  "id": "HST-0347",
+  "month": "2025-12",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 2.31
+ },
+ {
+  "id": "HST-0348",
+  "month": "2025-12",
+  "lane": "MIA-ORL",
+  "planned_days": 2.0,
+  "actual_days": 2.58
+ },
+ {
+  "id": "HST-0349",
+  "month": "2025-12",
+  "lane": "MIA-ORL",
+  "planned_days": 2.0,
+  "actual_days": 3.15
+ },
+ {
+  "id": "HST-0350",
+  "month": "2025-12",
+  "lane": "MIA-ORL",
+  "planned_days": 2.0,
+  "actual_days": 3.26
+ },
+ {
+  "id": "HST-0351",
+  "month": "2025-12",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 1.46
+ },
+ {
+  "id": "HST-0352",
+  "month": "2025-12",
+  "lane": "MIA-ORL",
+  "planned_days": 2.0,
+  "actual_days": 3.3
+ },
+ {
+  "id": "HST-0353",
+  "month": "2025-12",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 1.22
+ },
+ {
+  "id": "HST-0354",
+  "month": "2025-12",
+  "lane": "MIA-ORL",
+  "planned_days": 2.0,
+  "actual_days": 3.18
+ },
+ {
+  "id": "HST-0355",
+  "month": "2025-12",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 2.3
+ },
+ {
+  "id": "HST-0356",
+  "month": "2025-12",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 2.46
+ },
+ {
+  "id": "HST-0357",
+  "month": "2025-12",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 2.08
+ },
+ {
+  "id": "HST-0358",
+  "month": "2025-12",
+  "lane": "MIA-ORL",
+  "planned_days": 2.0,
+  "actual_days": 3.75
+ },
+ {
+  "id": "HST-0359",
+  "month": "2025-12",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 1.85
+ },
+ {
+  "id": "HST-0360",
+  "month": "2025-12",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 2.26
+ },
+ {
+  "id": "HST-0361",
+  "month": "2026-01",
+  "lane": "DEN-DAL",
+  "planned_days": 3.0,
+  "actual_days": 5.0
+ },
+ {
+  "id": "HST-0362",
+  "month": "2026-01",
+  "lane": "DEN-DAL",
+  "planned_days": 3.0,
+  "actual_days": 4.92
+ },
+ {
+  "id": "HST-0363",
+  "month": "2026-01",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 4.52
+ },
+ {
+  "id": "HST-0364",
+  "month": "2026-01",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 4.31
+ },
+ {
+  "id": "HST-0365",
+  "month": "2026-01",
+  "lane": "DEN-DAL",
+  "planned_days": 3.0,
+  "actual_days": 5.26
+ },
+ {
+  "id": "HST-0366",
+  "month": "2026-01",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 4.95
+ },
+ {
+  "id": "HST-0367",
+  "month": "2026-01",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 4.27
+ },
+ {
+  "id": "HST-0368",
+  "month": "2026-01",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 4.3
+ },
+ {
+  "id": "HST-0369",
+  "month": "2026-01",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 4.0
+ },
+ {
+  "id": "HST-0370",
+  "month": "2026-01",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 4.25
+ },
+ {
+  "id": "HST-0371",
+  "month": "2026-01",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 4.07
+ },
+ {
+  "id": "HST-0372",
+  "month": "2026-01",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 4.62
+ },
+ {
+  "id": "HST-0373",
+  "month": "2026-01",
+  "lane": "DEN-DAL",
+  "planned_days": 3.0,
+  "actual_days": 5.37
+ },
+ {
+  "id": "HST-0374",
+  "month": "2026-01",
+  "lane": "DEN-DAL",
+  "planned_days": 3.0,
+  "actual_days": 4.81
+ },
+ {
+  "id": "HST-0375",
+  "month": "2026-01",
+  "lane": "DEN-DAL",
+  "planned_days": 3.0,
+  "actual_days": 5.18
+ },
+ {
+  "id": "HST-0376",
+  "month": "2026-01",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 4.91
+ },
+ {
+  "id": "HST-0377",
+  "month": "2026-01",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 4.42
+ },
+ {
+  "id": "HST-0378",
+  "month": "2026-01",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 5.63
+ },
+ {
+  "id": "HST-0379",
+  "month": "2026-01",
+  "lane": "CHI-ATL",
+  "planned_days": 4.0,
+  "actual_days": 5.04
+ },
+ {
+  "id": "HST-0380",
+  "month": "2026-01",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 4.59
+ },
+ {
+  "id": "HST-0381",
+  "month": "2026-01",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 4.56
+ },
+ {
+  "id": "HST-0382",
+  "month": "2026-01",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 4.9
+ },
+ {
+  "id": "HST-0383",
+  "month": "2026-01",
+  "lane": "CHI-ATL",
+  "planned_days": 4.0,
+  "actual_days": 4.66
+ },
+ {
+  "id": "HST-0384",
+  "month": "2026-01",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 4.93
+ },
+ {
+  "id": "HST-0385",
+  "month": "2026-01",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 5.22
+ },
+ {
+  "id": "HST-0386",
+  "month": "2026-01",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 4.73
+ },
+ {
+  "id": "HST-0387",
+  "month": "2026-01",
+  "lane": "CHI-ATL",
+  "planned_days": 4.0,
+  "actual_days": 5.44
+ },
+ {
+  "id": "HST-0388",
+  "month": "2026-01",
+  "lane": "CHI-ATL",
+  "planned_days": 4.0,
+  "actual_days": 5.61
+ },
+ {
+  "id": "HST-0389",
+  "month": "2026-01",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 4.9
+ },
+ {
+  "id": "HST-0390",
+  "month": "2026-01",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 4.55
+ },
+ {
+  "id": "HST-0391",
+  "month": "2026-01",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 2.17
+ },
+ {
+  "id": "HST-0392",
+  "month": "2026-01",
+  "lane": "SEA-PDX",
+  "planned_days": 2.0,
+  "actual_days": 3.3
+ },
+ {
+  "id": "HST-0393",
+  "month": "2026-01",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 2.5
+ },
+ {
+  "id": "HST-0394",
+  "month": "2026-01",
+  "lane": "SEA-PDX",
+  "planned_days": 2.0,
+  "actual_days": 2.67
+ },
+ {
+  "id": "HST-0395",
+  "month": "2026-01",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 2.5
+ },
+ {
+  "id": "HST-0396",
+  "month": "2026-01",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 2.25
+ },
+ {
+  "id": "HST-0397",
+  "month": "2026-01",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 2.0
+ },
+ {
+  "id": "HST-0398",
+  "month": "2026-01",
+  "lane": "SEA-PDX",
+  "planned_days": 2.0,
+  "actual_days": 3.79
+ },
+ {
+  "id": "HST-0399",
+  "month": "2026-01",
+  "lane": "SEA-PDX",
+  "planned_days": 2.0,
+  "actual_days": 2.83
+ },
+ {
+  "id": "HST-0400",
+  "month": "2026-01",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 2.1
+ },
+ {
+  "id": "HST-0401",
+  "month": "2026-01",
+  "lane": "SEA-PDX",
+  "planned_days": 2.0,
+  "actual_days": 2.49
+ },
+ {
+  "id": "HST-0402",
+  "month": "2026-01",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 1.43
+ },
+ {
+  "id": "HST-0403",
+  "month": "2026-01",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 2.34
+ },
+ {
+  "id": "HST-0404",
+  "month": "2026-01",
+  "lane": "SEA-PDX",
+  "planned_days": 2.0,
+  "actual_days": 3.11
+ },
+ {
+  "id": "HST-0405",
+  "month": "2026-01",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 1.68
+ },
+ {
+  "id": "HST-0406",
+  "month": "2026-01",
+  "lane": "MIA-ORL",
+  "planned_days": 2.0,
+  "actual_days": 3.48
+ },
+ {
+  "id": "HST-0407",
+  "month": "2026-01",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 2.64
+ },
+ {
+  "id": "HST-0408",
+  "month": "2026-01",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 2.32
+ },
+ {
+  "id": "HST-0409",
+  "month": "2026-01",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 2.86
+ },
+ {
+  "id": "HST-0410",
+  "month": "2026-01",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 2.15
+ },
+ {
+  "id": "HST-0411",
+  "month": "2026-01",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 1.8
+ },
+ {
+  "id": "HST-0412",
+  "month": "2026-01",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 2.22
+ },
+ {
+  "id": "HST-0413",
+  "month": "2026-01",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 2.2
+ },
+ {
+  "id": "HST-0414",
+  "month": "2026-01",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 1.97
+ },
+ {
+  "id": "HST-0415",
+  "month": "2026-01",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 1.7
+ },
+ {
+  "id": "HST-0416",
+  "month": "2026-01",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 2.31
+ },
+ {
+  "id": "HST-0417",
+  "month": "2026-01",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 2.27
+ },
+ {
+  "id": "HST-0418",
+  "month": "2026-01",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 2.89
+ },
+ {
+  "id": "HST-0419",
+  "month": "2026-01",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 1.68
+ },
+ {
+  "id": "HST-0420",
+  "month": "2026-01",
+  "lane": "MIA-ORL",
+  "planned_days": 2.0,
+  "actual_days": 3.33
+ },
+ {
+  "id": "HST-0421",
+  "month": "2026-02",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 3.54
+ },
+ {
+  "id": "HST-0422",
+  "month": "2026-02",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 4.11
+ },
+ {
+  "id": "HST-0423",
+  "month": "2026-02",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 3.77
+ },
+ {
+  "id": "HST-0424",
+  "month": "2026-02",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 3.33
+ },
+ {
+  "id": "HST-0425",
+  "month": "2026-02",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 4.14
+ },
+ {
+  "id": "HST-0426",
+  "month": "2026-02",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 3.73
+ },
+ {
+  "id": "HST-0427",
+  "month": "2026-02",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 3.49
+ },
+ {
+  "id": "HST-0428",
+  "month": "2026-02",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 3.87
+ },
+ {
+  "id": "HST-0429",
+  "month": "2026-02",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 4.25
+ },
+ {
+  "id": "HST-0430",
+  "month": "2026-02",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 3.66
+ },
+ {
+  "id": "HST-0431",
+  "month": "2026-02",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 2.93
+ },
+ {
+  "id": "HST-0432",
+  "month": "2026-02",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 3.88
+ },
+ {
+  "id": "HST-0433",
+  "month": "2026-02",
+  "lane": "DEN-DAL",
+  "planned_days": 3.0,
+  "actual_days": 5.04
+ },
+ {
+  "id": "HST-0434",
+  "month": "2026-02",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 4.12
+ },
+ {
+  "id": "HST-0435",
+  "month": "2026-02",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 4.02
+ },
+ {
+  "id": "HST-0436",
+  "month": "2026-02",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 4.26
+ },
+ {
+  "id": "HST-0437",
+  "month": "2026-02",
+  "lane": "CHI-ATL",
+  "planned_days": 4.0,
+  "actual_days": 5.67
+ },
+ {
+  "id": "HST-0438",
+  "month": "2026-02",
+  "lane": "CHI-ATL",
+  "planned_days": 4.0,
+  "actual_days": 5.45
+ },
+ {
+  "id": "HST-0439",
+  "month": "2026-02",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 4.15
+ },
+ {
+  "id": "HST-0440",
+  "month": "2026-02",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 2.92
+ },
+ {
+  "id": "HST-0441",
+  "month": "2026-02",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 4.51
+ },
+ {
+  "id": "HST-0442",
+  "month": "2026-02",
+  "lane": "CHI-ATL",
+  "planned_days": 4.0,
+  "actual_days": 5.84
+ },
+ {
+  "id": "HST-0443",
+  "month": "2026-02",
+  "lane": "CHI-ATL",
+  "planned_days": 4.0,
+  "actual_days": 4.96
+ },
+ {
+  "id": "HST-0444",
+  "month": "2026-02",
+  "lane": "CHI-ATL",
+  "planned_days": 4.0,
+  "actual_days": 5.37
+ },
+ {
+  "id": "HST-0445",
+  "month": "2026-02",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 4.92
+ },
+ {
+  "id": "HST-0446",
+  "month": "2026-02",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 3.32
+ },
+ {
+  "id": "HST-0447",
+  "month": "2026-02",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 4.43
+ },
+ {
+  "id": "HST-0448",
+  "month": "2026-02",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 4.4
+ },
+ {
+  "id": "HST-0449",
+  "month": "2026-02",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 3.57
+ },
+ {
+  "id": "HST-0450",
+  "month": "2026-02",
+  "lane": "CHI-ATL",
+  "planned_days": 4.0,
+  "actual_days": 5.7
+ },
+ {
+  "id": "HST-0451",
+  "month": "2026-02",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 1.1
+ },
+ {
+  "id": "HST-0452",
+  "month": "2026-02",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 2.07
+ },
+ {
+  "id": "HST-0453",
+  "month": "2026-02",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 2.13
+ },
+ {
+  "id": "HST-0454",
+  "month": "2026-02",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 1.93
+ },
+ {
+  "id": "HST-0455",
+  "month": "2026-02",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 1.18
+ },
+ {
+  "id": "HST-0456",
+  "month": "2026-02",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 1.49
+ },
+ {
+  "id": "HST-0457",
+  "month": "2026-02",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 1.56
+ },
+ {
+  "id": "HST-0458",
+  "month": "2026-02",
+  "lane": "SEA-PDX",
+  "planned_days": 2.0,
+  "actual_days": 2.15
+ },
+ {
+  "id": "HST-0459",
+  "month": "2026-02",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 1.61
+ },
+ {
+  "id": "HST-0460",
+  "month": "2026-02",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 2.16
+ },
+ {
+  "id": "HST-0461",
+  "month": "2026-02",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 1.28
+ },
+ {
+  "id": "HST-0462",
+  "month": "2026-02",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 1.91
+ },
+ {
+  "id": "HST-0463",
+  "month": "2026-02",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 1.65
+ },
+ {
+  "id": "HST-0464",
+  "month": "2026-02",
+  "lane": "SEA-PDX",
+  "planned_days": 2.0,
+  "actual_days": 2.74
+ },
+ {
+  "id": "HST-0465",
+  "month": "2026-02",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 1.36
+ },
+ {
+  "id": "HST-0466",
+  "month": "2026-02",
+  "lane": "MIA-ORL",
+  "planned_days": 2.0,
+  "actual_days": 3.27
+ },
+ {
+  "id": "HST-0467",
+  "month": "2026-02",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 1.95
+ },
+ {
+  "id": "HST-0468",
+  "month": "2026-02",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 2.63
+ },
+ {
+  "id": "HST-0469",
+  "month": "2026-02",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 1.81
+ },
+ {
+  "id": "HST-0470",
+  "month": "2026-02",
+  "lane": "MIA-ORL",
+  "planned_days": 2.0,
+  "actual_days": 3.61
+ },
+ {
+  "id": "HST-0471",
+  "month": "2026-02",
+  "lane": "MIA-ORL",
+  "planned_days": 2.0,
+  "actual_days": 3.14
+ },
+ {
+  "id": "HST-0472",
+  "month": "2026-02",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 1.95
+ },
+ {
+  "id": "HST-0473",
+  "month": "2026-02",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 1.01
+ },
+ {
+  "id": "HST-0474",
+  "month": "2026-02",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 2.16
+ },
+ {
+  "id": "HST-0475",
+  "month": "2026-02",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 2.63
+ },
+ {
+  "id": "HST-0476",
+  "month": "2026-02",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 1.62
+ },
+ {
+  "id": "HST-0477",
+  "month": "2026-02",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 2.29
+ },
+ {
+  "id": "HST-0478",
+  "month": "2026-02",
+  "lane": "MIA-ORL",
+  "planned_days": 2.0,
+  "actual_days": 3.66
+ },
+ {
+  "id": "HST-0479",
+  "month": "2026-02",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 2.3
+ },
+ {
+  "id": "HST-0480",
+  "month": "2026-02",
+  "lane": "MIA-ORL",
+  "planned_days": 2.0,
+  "actual_days": 2.38
+ },
+ {
+  "id": "HST-0481",
+  "month": "2026-03",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 3.24
+ },
+ {
+  "id": "HST-0482",
+  "month": "2026-03",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 3.71
+ },
+ {
+  "id": "HST-0483",
+  "month": "2026-03",
+  "lane": "DEN-DAL",
+  "planned_days": 3.0,
+  "actual_days": 4.63
+ },
+ {
+  "id": "HST-0484",
+  "month": "2026-03",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 3.53
+ },
+ {
+  "id": "HST-0485",
+  "month": "2026-03",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 2.92
+ },
+ {
+  "id": "HST-0486",
+  "month": "2026-03",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 3.72
+ },
+ {
+  "id": "HST-0487",
+  "month": "2026-03",
+  "lane": "DEN-DAL",
+  "planned_days": 3.0,
+  "actual_days": 4.17
+ },
+ {
+  "id": "HST-0488",
+  "month": "2026-03",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 3.33
+ },
+ {
+  "id": "HST-0489",
+  "month": "2026-03",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 3.71
+ },
+ {
+  "id": "HST-0490",
+  "month": "2026-03",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 3.38
+ },
+ {
+  "id": "HST-0491",
+  "month": "2026-03",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 3.79
+ },
+ {
+  "id": "HST-0492",
+  "month": "2026-03",
+  "lane": "DEN-DAL",
+  "planned_days": 3.0,
+  "actual_days": 4.67
+ },
+ {
+  "id": "HST-0493",
+  "month": "2026-03",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 3.5
+ },
+ {
+  "id": "HST-0494",
+  "month": "2026-03",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 3.59
+ },
+ {
+  "id": "HST-0495",
+  "month": "2026-03",
+  "lane": "DEN-DAL",
+  "planned_days": 3.0,
+  "actual_days": 4.63
+ },
+ {
+  "id": "HST-0496",
+  "month": "2026-03",
+  "lane": "CHI-ATL",
+  "planned_days": 4.0,
+  "actual_days": 4.72
+ },
+ {
+  "id": "HST-0497",
+  "month": "2026-03",
+  "lane": "CHI-ATL",
+  "planned_days": 4.0,
+  "actual_days": 4.94
+ },
+ {
+  "id": "HST-0498",
+  "month": "2026-03",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 3.21
+ },
+ {
+  "id": "HST-0499",
+  "month": "2026-03",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 3.84
+ },
+ {
+  "id": "HST-0500",
+  "month": "2026-03",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 4.21
+ },
+ {
+  "id": "HST-0501",
+  "month": "2026-03",
+  "lane": "CHI-ATL",
+  "planned_days": 4.0,
+  "actual_days": 4.87
+ },
+ {
+  "id": "HST-0502",
+  "month": "2026-03",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 4.33
+ },
+ {
+  "id": "HST-0503",
+  "month": "2026-03",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 3.93
+ },
+ {
+  "id": "HST-0504",
+  "month": "2026-03",
+  "lane": "CHI-ATL",
+  "planned_days": 4.0,
+  "actual_days": 5.22
+ },
+ {
+  "id": "HST-0505",
+  "month": "2026-03",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 3.71
+ },
+ {
+  "id": "HST-0506",
+  "month": "2026-03",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 4.26
+ },
+ {
+  "id": "HST-0507",
+  "month": "2026-03",
+  "lane": "CHI-ATL",
+  "planned_days": 4.0,
+  "actual_days": 4.33
+ },
+ {
+  "id": "HST-0508",
+  "month": "2026-03",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 3.8
+ },
+ {
+  "id": "HST-0509",
+  "month": "2026-03",
+  "lane": "CHI-ATL",
+  "planned_days": 4.0,
+  "actual_days": 4.79
+ },
+ {
+  "id": "HST-0510",
+  "month": "2026-03",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 3.92
+ },
+ {
+  "id": "HST-0511",
+  "month": "2026-03",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 1.41
+ },
+ {
+  "id": "HST-0512",
+  "month": "2026-03",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 1.01
+ },
+ {
+  "id": "HST-0513",
+  "month": "2026-03",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 1.52
+ },
+ {
+  "id": "HST-0514",
+  "month": "2026-03",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 1.28
+ },
+ {
+  "id": "HST-0515",
+  "month": "2026-03",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 1.6
+ },
+ {
+  "id": "HST-0516",
+  "month": "2026-03",
+  "lane": "SEA-PDX",
+  "planned_days": 2.0,
+  "actual_days": 3.2
+ },
+ {
+  "id": "HST-0517",
+  "month": "2026-03",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 1.55
+ },
+ {
+  "id": "HST-0518",
+  "month": "2026-03",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 1.04
+ },
+ {
+  "id": "HST-0519",
+  "month": "2026-03",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 0.65
+ },
+ {
+  "id": "HST-0520",
+  "month": "2026-03",
+  "lane": "SEA-PDX",
+  "planned_days": 2.0,
+  "actual_days": 1.78
+ },
+ {
+  "id": "HST-0521",
+  "month": "2026-03",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 1.62
+ },
+ {
+  "id": "HST-0522",
+  "month": "2026-03",
+  "lane": "SEA-PDX",
+  "planned_days": 2.0,
+  "actual_days": 2.53
+ },
+ {
+  "id": "HST-0523",
+  "month": "2026-03",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 1.28
+ },
+ {
+  "id": "HST-0524",
+  "month": "2026-03",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 1.58
+ },
+ {
+  "id": "HST-0525",
+  "month": "2026-03",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 1.29
+ },
+ {
+  "id": "HST-0526",
+  "month": "2026-03",
+  "lane": "MIA-ORL",
+  "planned_days": 2.0,
+  "actual_days": 2.89
+ },
+ {
+  "id": "HST-0527",
+  "month": "2026-03",
+  "lane": "MIA-ORL",
+  "planned_days": 2.0,
+  "actual_days": 2.44
+ },
+ {
+  "id": "HST-0528",
+  "month": "2026-03",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 1.38
+ },
+ {
+  "id": "HST-0529",
+  "month": "2026-03",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 1.28
+ },
+ {
+  "id": "HST-0530",
+  "month": "2026-03",
+  "lane": "MIA-ORL",
+  "planned_days": 2.0,
+  "actual_days": 2.81
+ },
+ {
+  "id": "HST-0531",
+  "month": "2026-03",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 1.69
+ },
+ {
+  "id": "HST-0532",
+  "month": "2026-03",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 1.65
+ },
+ {
+  "id": "HST-0533",
+  "month": "2026-03",
+  "lane": "MIA-ORL",
+  "planned_days": 2.0,
+  "actual_days": 2.19
+ },
+ {
+  "id": "HST-0534",
+  "month": "2026-03",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 1.64
+ },
+ {
+  "id": "HST-0535",
+  "month": "2026-03",
+  "lane": "MIA-ORL",
+  "planned_days": 2.0,
+  "actual_days": 2.06
+ },
+ {
+  "id": "HST-0536",
+  "month": "2026-03",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 1.42
+ },
+ {
+  "id": "HST-0537",
+  "month": "2026-03",
+  "lane": "MIA-ORL",
+  "planned_days": 2.0,
+  "actual_days": 2.92
+ },
+ {
+  "id": "HST-0538",
+  "month": "2026-03",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 2.13
+ },
+ {
+  "id": "HST-0539",
+  "month": "2026-03",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 1.39
+ },
+ {
+  "id": "HST-0540",
+  "month": "2026-03",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 1.24
+ },
+ {
+  "id": "HST-0541",
+  "month": "2026-04",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 3.38
+ },
+ {
+  "id": "HST-0542",
+  "month": "2026-04",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 2.57
+ },
+ {
+  "id": "HST-0543",
+  "month": "2026-04",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 4.08
+ },
+ {
+  "id": "HST-0544",
+  "month": "2026-04",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 3.48
+ },
+ {
+  "id": "HST-0545",
+  "month": "2026-04",
+  "lane": "DEN-DAL",
+  "planned_days": 3.0,
+  "actual_days": 4.61
+ },
+ {
+  "id": "HST-0546",
+  "month": "2026-04",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 4.01
+ },
+ {
+  "id": "HST-0547",
+  "month": "2026-04",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 3.19
+ },
+ {
+  "id": "HST-0548",
+  "month": "2026-04",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 3.49
+ },
+ {
+  "id": "HST-0549",
+  "month": "2026-04",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 2.71
+ },
+ {
+  "id": "HST-0550",
+  "month": "2026-04",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 3.86
+ },
+ {
+  "id": "HST-0551",
+  "month": "2026-04",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 3.49
+ },
+ {
+  "id": "HST-0552",
+  "month": "2026-04",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 3.49
+ },
+ {
+  "id": "HST-0553",
+  "month": "2026-04",
+  "lane": "DEN-DAL",
+  "planned_days": 3.0,
+  "actual_days": 4.54
+ },
+ {
+  "id": "HST-0554",
+  "month": "2026-04",
+  "lane": "DEN-DAL",
+  "planned_days": 3.0,
+  "actual_days": 4.02
+ },
+ {
+  "id": "HST-0555",
+  "month": "2026-04",
+  "lane": "DEN-DAL",
+  "planned_days": 3.0,
+  "actual_days": 4.99
+ },
+ {
+  "id": "HST-0556",
+  "month": "2026-04",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 3.61
+ },
+ {
+  "id": "HST-0557",
+  "month": "2026-04",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 3.76
+ },
+ {
+  "id": "HST-0558",
+  "month": "2026-04",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 4.09
+ },
+ {
+  "id": "HST-0559",
+  "month": "2026-04",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 4.26
+ },
+ {
+  "id": "HST-0560",
+  "month": "2026-04",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 4.19
+ },
+ {
+  "id": "HST-0561",
+  "month": "2026-04",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 4.57
+ },
+ {
+  "id": "HST-0562",
+  "month": "2026-04",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 4.58
+ },
+ {
+  "id": "HST-0563",
+  "month": "2026-04",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 4.76
+ },
+ {
+  "id": "HST-0564",
+  "month": "2026-04",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 4.2
+ },
+ {
+  "id": "HST-0565",
+  "month": "2026-04",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 4.36
+ },
+ {
+  "id": "HST-0566",
+  "month": "2026-04",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 3.58
+ },
+ {
+  "id": "HST-0567",
+  "month": "2026-04",
+  "lane": "CHI-ATL",
+  "planned_days": 4.0,
+  "actual_days": 4.96
+ },
+ {
+  "id": "HST-0568",
+  "month": "2026-04",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 3.62
+ },
+ {
+  "id": "HST-0569",
+  "month": "2026-04",
+  "lane": "CHI-ATL",
+  "planned_days": 4.0,
+  "actual_days": 5.33
+ },
+ {
+  "id": "HST-0570",
+  "month": "2026-04",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 3.28
+ },
+ {
+  "id": "HST-0571",
+  "month": "2026-04",
+  "lane": "SEA-PDX",
+  "planned_days": 2.0,
+  "actual_days": 2.28
+ },
+ {
+  "id": "HST-0572",
+  "month": "2026-04",
+  "lane": "SEA-PDX",
+  "planned_days": 2.0,
+  "actual_days": 2.6
+ },
+ {
+  "id": "HST-0573",
+  "month": "2026-04",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 1.05
+ },
+ {
+  "id": "HST-0574",
+  "month": "2026-04",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 1.34
+ },
+ {
+  "id": "HST-0575",
+  "month": "2026-04",
+  "lane": "SEA-PDX",
+  "planned_days": 2.0,
+  "actual_days": 2.3
+ },
+ {
+  "id": "HST-0576",
+  "month": "2026-04",
+  "lane": "SEA-PDX",
+  "planned_days": 2.0,
+  "actual_days": 1.96
+ },
+ {
+  "id": "HST-0577",
+  "month": "2026-04",
+  "lane": "SEA-PDX",
+  "planned_days": 2.0,
+  "actual_days": 2.94
+ },
+ {
+  "id": "HST-0578",
+  "month": "2026-04",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 1.38
+ },
+ {
+  "id": "HST-0579",
+  "month": "2026-04",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 0.79
+ },
+ {
+  "id": "HST-0580",
+  "month": "2026-04",
+  "lane": "SEA-PDX",
+  "planned_days": 2.0,
+  "actual_days": 1.9
+ },
+ {
+  "id": "HST-0581",
+  "month": "2026-04",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 1.0
+ },
+ {
+  "id": "HST-0582",
+  "month": "2026-04",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 0.92
+ },
+ {
+  "id": "HST-0583",
+  "month": "2026-04",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 0.91
+ },
+ {
+  "id": "HST-0584",
+  "month": "2026-04",
+  "lane": "SEA-PDX",
+  "planned_days": 2.0,
+  "actual_days": 2.45
+ },
+ {
+  "id": "HST-0585",
+  "month": "2026-04",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 1.21
+ },
+ {
+  "id": "HST-0586",
+  "month": "2026-04",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 1.63
+ },
+ {
+  "id": "HST-0587",
+  "month": "2026-04",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 1.66
+ },
+ {
+  "id": "HST-0588",
+  "month": "2026-04",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 2.28
+ },
+ {
+  "id": "HST-0589",
+  "month": "2026-04",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 1.75
+ },
+ {
+  "id": "HST-0590",
+  "month": "2026-04",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 1.22
+ },
+ {
+  "id": "HST-0591",
+  "month": "2026-04",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 1.36
+ },
+ {
+  "id": "HST-0592",
+  "month": "2026-04",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 1.9
+ },
+ {
+  "id": "HST-0593",
+  "month": "2026-04",
+  "lane": "MIA-ORL",
+  "planned_days": 2.0,
+  "actual_days": 2.48
+ },
+ {
+  "id": "HST-0594",
+  "month": "2026-04",
+  "lane": "MIA-ORL",
+  "planned_days": 2.0,
+  "actual_days": 2.59
+ },
+ {
+  "id": "HST-0595",
+  "month": "2026-04",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 2.17
+ },
+ {
+  "id": "HST-0596",
+  "month": "2026-04",
+  "lane": "MIA-ORL",
+  "planned_days": 2.0,
+  "actual_days": 2.92
+ },
+ {
+  "id": "HST-0597",
+  "month": "2026-04",
+  "lane": "MIA-ORL",
+  "planned_days": 2.0,
+  "actual_days": 3.19
+ },
+ {
+  "id": "HST-0598",
+  "month": "2026-04",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 1.92
+ },
+ {
+  "id": "HST-0599",
+  "month": "2026-04",
+  "lane": "MIA-ORL",
+  "planned_days": 2.0,
+  "actual_days": 2.81
+ },
+ {
+  "id": "HST-0600",
+  "month": "2026-04",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 1.53
+ },
+ {
+  "id": "HST-0601",
+  "month": "2026-05",
+  "lane": "DEN-DAL",
+  "planned_days": 3.0,
+  "actual_days": 4.32
+ },
+ {
+  "id": "HST-0602",
+  "month": "2026-05",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 2.67
+ },
+ {
+  "id": "HST-0603",
+  "month": "2026-05",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 3.86
+ },
+ {
+  "id": "HST-0604",
+  "month": "2026-05",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 3.35
+ },
+ {
+  "id": "HST-0605",
+  "month": "2026-05",
+  "lane": "DEN-DAL",
+  "planned_days": 3.0,
+  "actual_days": 4.62
+ },
+ {
+  "id": "HST-0606",
+  "month": "2026-05",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 2.5
+ },
+ {
+  "id": "HST-0607",
+  "month": "2026-05",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 3.17
+ },
+ {
+  "id": "HST-0608",
+  "month": "2026-05",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 3.2
+ },
+ {
+  "id": "HST-0609",
+  "month": "2026-05",
+  "lane": "DEN-DAL",
+  "planned_days": 3.0,
+  "actual_days": 4.28
+ },
+ {
+  "id": "HST-0610",
+  "month": "2026-05",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 4.13
+ },
+ {
+  "id": "HST-0611",
+  "month": "2026-05",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 2.5
+ },
+ {
+  "id": "HST-0612",
+  "month": "2026-05",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 3.39
+ },
+ {
+  "id": "HST-0613",
+  "month": "2026-05",
+  "lane": "DEN-DAL",
+  "planned_days": 3.0,
+  "actual_days": 4.36
+ },
+ {
+  "id": "HST-0614",
+  "month": "2026-05",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 3.87
+ },
+ {
+  "id": "HST-0615",
+  "month": "2026-05",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 3.65
+ },
+ {
+  "id": "HST-0616",
+  "month": "2026-05",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 3.96
+ },
+ {
+  "id": "HST-0617",
+  "month": "2026-05",
+  "lane": "CHI-ATL",
+  "planned_days": 4.0,
+  "actual_days": 5.46
+ },
+ {
+  "id": "HST-0618",
+  "month": "2026-05",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 3.67
+ },
+ {
+  "id": "HST-0619",
+  "month": "2026-05",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 3.98
+ },
+ {
+  "id": "HST-0620",
+  "month": "2026-05",
+  "lane": "CHI-ATL",
+  "planned_days": 4.0,
+  "actual_days": 4.6
+ },
+ {
+  "id": "HST-0621",
+  "month": "2026-05",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 3.65
+ },
+ {
+  "id": "HST-0622",
+  "month": "2026-05",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 3.61
+ },
+ {
+  "id": "HST-0623",
+  "month": "2026-05",
+  "lane": "CHI-ATL",
+  "planned_days": 4.0,
+  "actual_days": 4.29
+ },
+ {
+  "id": "HST-0624",
+  "month": "2026-05",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 3.82
+ },
+ {
+  "id": "HST-0625",
+  "month": "2026-05",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 4.46
+ },
+ {
+  "id": "HST-0626",
+  "month": "2026-05",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 3.88
+ },
+ {
+  "id": "HST-0627",
+  "month": "2026-05",
+  "lane": "CHI-ATL",
+  "planned_days": 4.0,
+  "actual_days": 4.99
+ },
+ {
+  "id": "HST-0628",
+  "month": "2026-05",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 3.6
+ },
+ {
+  "id": "HST-0629",
+  "month": "2026-05",
+  "lane": "CHI-ATL",
+  "planned_days": 4.0,
+  "actual_days": 5.12
+ },
+ {
+  "id": "HST-0630",
+  "month": "2026-05",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 4.18
+ },
+ {
+  "id": "HST-0631",
+  "month": "2026-05",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 1.27
+ },
+ {
+  "id": "HST-0632",
+  "month": "2026-05",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 1.75
+ },
+ {
+  "id": "HST-0633",
+  "month": "2026-05",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 1.33
+ },
+ {
+  "id": "HST-0634",
+  "month": "2026-05",
+  "lane": "SEA-PDX",
+  "planned_days": 2.0,
+  "actual_days": 1.92
+ },
+ {
+  "id": "HST-0635",
+  "month": "2026-05",
+  "lane": "SEA-PDX",
+  "planned_days": 2.0,
+  "actual_days": 2.97
+ },
+ {
+  "id": "HST-0636",
+  "month": "2026-05",
+  "lane": "SEA-PDX",
+  "planned_days": 2.0,
+  "actual_days": 1.83
+ },
+ {
+  "id": "HST-0637",
+  "month": "2026-05",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 1.19
+ },
+ {
+  "id": "HST-0638",
+  "month": "2026-05",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 0.92
+ },
+ {
+  "id": "HST-0639",
+  "month": "2026-05",
+  "lane": "SEA-PDX",
+  "planned_days": 2.0,
+  "actual_days": 1.91
+ },
+ {
+  "id": "HST-0640",
+  "month": "2026-05",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 0.9
+ },
+ {
+  "id": "HST-0641",
+  "month": "2026-05",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 1.39
+ },
+ {
+  "id": "HST-0642",
+  "month": "2026-05",
+  "lane": "SEA-PDX",
+  "planned_days": 2.0,
+  "actual_days": 2.41
+ },
+ {
+  "id": "HST-0643",
+  "month": "2026-05",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 1.23
+ },
+ {
+  "id": "HST-0644",
+  "month": "2026-05",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 1.2
+ },
+ {
+  "id": "HST-0645",
+  "month": "2026-05",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 1.5
+ },
+ {
+  "id": "HST-0646",
+  "month": "2026-05",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 1.83
+ },
+ {
+  "id": "HST-0647",
+  "month": "2026-05",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 1.14
+ },
+ {
+  "id": "HST-0648",
+  "month": "2026-05",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 1.33
+ },
+ {
+  "id": "HST-0649",
+  "month": "2026-05",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 1.28
+ },
+ {
+  "id": "HST-0650",
+  "month": "2026-05",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 1.28
+ },
+ {
+  "id": "HST-0651",
+  "month": "2026-05",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 1.88
+ },
+ {
+  "id": "HST-0652",
+  "month": "2026-05",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 1.48
+ },
+ {
+  "id": "HST-0653",
+  "month": "2026-05",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 2.07
+ },
+ {
+  "id": "HST-0654",
+  "month": "2026-05",
+  "lane": "MIA-ORL",
+  "planned_days": 2.0,
+  "actual_days": 2.92
+ },
+ {
+  "id": "HST-0655",
+  "month": "2026-05",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 1.34
+ },
+ {
+  "id": "HST-0656",
+  "month": "2026-05",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 1.78
+ },
+ {
+  "id": "HST-0657",
+  "month": "2026-05",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 1.28
+ },
+ {
+  "id": "HST-0658",
+  "month": "2026-05",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 1.19
+ },
+ {
+  "id": "HST-0659",
+  "month": "2026-05",
+  "lane": "MIA-ORL",
+  "planned_days": 2.0,
+  "actual_days": 2.34
+ },
+ {
+  "id": "HST-0660",
+  "month": "2026-05",
+  "lane": "MIA-ORL",
+  "planned_days": 2.0,
+  "actual_days": 2.26
+ },
+ {
+  "id": "HST-0661",
+  "month": "2026-06",
+  "lane": "DEN-DAL",
+  "planned_days": 3.0,
+  "actual_days": 4.16
+ },
+ {
+  "id": "HST-0662",
+  "month": "2026-06",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 3.41
+ },
+ {
+  "id": "HST-0663",
+  "month": "2026-06",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 3.48
+ },
+ {
+  "id": "HST-0664",
+  "month": "2026-06",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 3.43
+ },
+ {
+  "id": "HST-0665",
+  "month": "2026-06",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 3.88
+ },
+ {
+  "id": "HST-0666",
+  "month": "2026-06",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 4.14
+ },
+ {
+  "id": "HST-0667",
+  "month": "2026-06",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 2.96
+ },
+ {
+  "id": "HST-0668",
+  "month": "2026-06",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 3.02
+ },
+ {
+  "id": "HST-0669",
+  "month": "2026-06",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 2.99
+ },
+ {
+  "id": "HST-0670",
+  "month": "2026-06",
+  "lane": "DEN-DAL",
+  "planned_days": 3.0,
+  "actual_days": 4.65
+ },
+ {
+  "id": "HST-0671",
+  "month": "2026-06",
+  "lane": "DEN-DAL",
+  "planned_days": 3.0,
+  "actual_days": 4.15
+ },
+ {
+  "id": "HST-0672",
+  "month": "2026-06",
+  "lane": "DEN-DAL",
+  "planned_days": 3.0,
+  "actual_days": 4.07
+ },
+ {
+  "id": "HST-0673",
+  "month": "2026-06",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 3.26
+ },
+ {
+  "id": "HST-0674",
+  "month": "2026-06",
+  "lane": "DEN-DAL",
+  "planned_days": 3.0,
+  "actual_days": 4.39
+ },
+ {
+  "id": "HST-0675",
+  "month": "2026-06",
+  "lane": "DEN-DAL",
+  "planned_days": 2.0,
+  "actual_days": 4.04
+ },
+ {
+  "id": "HST-0676",
+  "month": "2026-06",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 3.88
+ },
+ {
+  "id": "HST-0677",
+  "month": "2026-06",
+  "lane": "CHI-ATL",
+  "planned_days": 4.0,
+  "actual_days": 4.52
+ },
+ {
+  "id": "HST-0678",
+  "month": "2026-06",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 3.81
+ },
+ {
+  "id": "HST-0679",
+  "month": "2026-06",
+  "lane": "CHI-ATL",
+  "planned_days": 4.0,
+  "actual_days": 5.04
+ },
+ {
+  "id": "HST-0680",
+  "month": "2026-06",
+  "lane": "CHI-ATL",
+  "planned_days": 4.0,
+  "actual_days": 4.81
+ },
+ {
+  "id": "HST-0681",
+  "month": "2026-06",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 4.51
+ },
+ {
+  "id": "HST-0682",
+  "month": "2026-06",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 5.1
+ },
+ {
+  "id": "HST-0683",
+  "month": "2026-06",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 3.77
+ },
+ {
+  "id": "HST-0684",
+  "month": "2026-06",
+  "lane": "CHI-ATL",
+  "planned_days": 4.0,
+  "actual_days": 4.74
+ },
+ {
+  "id": "HST-0685",
+  "month": "2026-06",
+  "lane": "CHI-ATL",
+  "planned_days": 4.0,
+  "actual_days": 5.19
+ },
+ {
+  "id": "HST-0686",
+  "month": "2026-06",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 3.79
+ },
+ {
+  "id": "HST-0687",
+  "month": "2026-06",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 3.5
+ },
+ {
+  "id": "HST-0688",
+  "month": "2026-06",
+  "lane": "CHI-ATL",
+  "planned_days": 4.0,
+  "actual_days": 4.45
+ },
+ {
+  "id": "HST-0689",
+  "month": "2026-06",
+  "lane": "CHI-ATL",
+  "planned_days": 4.0,
+  "actual_days": 5.23
+ },
+ {
+  "id": "HST-0690",
+  "month": "2026-06",
+  "lane": "CHI-ATL",
+  "planned_days": 3.0,
+  "actual_days": 3.84
+ },
+ {
+  "id": "HST-0691",
+  "month": "2026-06",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 1.25
+ },
+ {
+  "id": "HST-0692",
+  "month": "2026-06",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 1.15
+ },
+ {
+  "id": "HST-0693",
+  "month": "2026-06",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 1.35
+ },
+ {
+  "id": "HST-0694",
+  "month": "2026-06",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 0.97
+ },
+ {
+  "id": "HST-0695",
+  "month": "2026-06",
+  "lane": "SEA-PDX",
+  "planned_days": 2.0,
+  "actual_days": 2.42
+ },
+ {
+  "id": "HST-0696",
+  "month": "2026-06",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 1.07
+ },
+ {
+  "id": "HST-0697",
+  "month": "2026-06",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 0.89
+ },
+ {
+  "id": "HST-0698",
+  "month": "2026-06",
+  "lane": "SEA-PDX",
+  "planned_days": 2.0,
+  "actual_days": 1.97
+ },
+ {
+  "id": "HST-0699",
+  "month": "2026-06",
+  "lane": "SEA-PDX",
+  "planned_days": 2.0,
+  "actual_days": 2.96
+ },
+ {
+  "id": "HST-0700",
+  "month": "2026-06",
+  "lane": "SEA-PDX",
+  "planned_days": 2.0,
+  "actual_days": 2.11
+ },
+ {
+  "id": "HST-0701",
+  "month": "2026-06",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 0.72
+ },
+ {
+  "id": "HST-0702",
+  "month": "2026-06",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 1.29
+ },
+ {
+  "id": "HST-0703",
+  "month": "2026-06",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 0.61
+ },
+ {
+  "id": "HST-0704",
+  "month": "2026-06",
+  "lane": "SEA-PDX",
+  "planned_days": 2.0,
+  "actual_days": 2.45
+ },
+ {
+  "id": "HST-0705",
+  "month": "2026-06",
+  "lane": "SEA-PDX",
+  "planned_days": 1.0,
+  "actual_days": 1.3
+ },
+ {
+  "id": "HST-0706",
+  "month": "2026-06",
+  "lane": "MIA-ORL",
+  "planned_days": 2.0,
+  "actual_days": 2.21
+ },
+ {
+  "id": "HST-0707",
+  "month": "2026-06",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 1.37
+ },
+ {
+  "id": "HST-0708",
+  "month": "2026-06",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 1.5
+ },
+ {
+  "id": "HST-0709",
+  "month": "2026-06",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 2.03
+ },
+ {
+  "id": "HST-0710",
+  "month": "2026-06",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 1.96
+ },
+ {
+  "id": "HST-0711",
+  "month": "2026-06",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 2.22
+ },
+ {
+  "id": "HST-0712",
+  "month": "2026-06",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 1.51
+ },
+ {
+  "id": "HST-0713",
+  "month": "2026-06",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 1.97
+ },
+ {
+  "id": "HST-0714",
+  "month": "2026-06",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 2.04
+ },
+ {
+  "id": "HST-0715",
+  "month": "2026-06",
+  "lane": "MIA-ORL",
+  "planned_days": 2.0,
+  "actual_days": 2.71
+ },
+ {
+  "id": "HST-0716",
+  "month": "2026-06",
+  "lane": "MIA-ORL",
+  "planned_days": 2.0,
+  "actual_days": 2.65
+ },
+ {
+  "id": "HST-0717",
+  "month": "2026-06",
+  "lane": "MIA-ORL",
+  "planned_days": 1.0,
+  "actual_days": 1.91
+ },
+ {
+  "id": "HST-0718",
+  "month": "2026-06",
+  "lane": "MIA-ORL",
+  "planned_days": 2.0,
+  "actual_days": 3.54
+ },
+ {
+  "id": "HST-0719",
+  "month": "2026-06",
+  "lane": "MIA-ORL",
+  "planned_days": 2.0,
+  "actual_days": 3.34
+ },
+ {
+  "id": "HST-0720",
+  "month": "2026-06",
+  "lane": "MIA-ORL",
+  "planned_days": 2.0,
+  "actual_days": 2.92
+ }
+]

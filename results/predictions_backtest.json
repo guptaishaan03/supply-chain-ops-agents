@@ -1,0 +1,38 @@
+{
+  "dataset": "simulated shipment_history.json (seed 7)",
+  "train_rows": 540,
+  "test_rows": 180,
+  "train_months": [
+    "2025-07",
+    "2025-08",
+    "2025-09",
+    "2025-10",
+    "2025-11",
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03"
+  ],
+  "test_months": [
+    "2026-04",
+    "2026-05",
+    "2026-06"
+  ],
+  "incumbent": "planned-days rule",
+  "incumbent_mae_days": 0.8396,
+  "challenger": "lane_mean_delay",
+  "challenger_mae_days": 0.3414,
+  "improvement_pct": 59.34,
+  "beats_incumbent": true,
+  "model": {
+    "kind": "lane_mean_delay",
+    "lane_delay_days": {
+      "CHI-ATL": 1.108,
+      "DEN-DAL": 1.613,
+      "MIA-ORL": 0.7701,
+      "SEA-PDX": 0.4295
+    },
+    "global_delay_days": 0.9801,
+    "trained_on_rows": 540
+  }
+}

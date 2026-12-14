@@ -9,8 +9,9 @@ def test_full_operation_runs_all_agents_with_outcomes():
     systems, queue = Systems.from_seed(), HumanQueue()
     report = Orchestrator(systems, default_context(), queue).run_operation()
     assert report.roster == Orchestrator.ORDER
-    assert len(report.agent_runs) == 8
+    assert len(report.agent_runs) == 9
     o = report.outcomes
+    assert o["predictions_promotions_queued"] == 1  # queued for a human, never auto-promoted
     assert o["orders_entered"] == 5            # 3 email POs + 2 document POs
     assert o["work_orders_raised"] == 2        # RF-101 + RF-102
     assert o["customs_flags"] == 3             # MFT-1..3 flagged

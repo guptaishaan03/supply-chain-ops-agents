@@ -14,6 +14,7 @@ from opsgraph.corrections import draft_from_correction, publish_proposal
 from opsgraph.human_queue import HumanQueue
 from opsgraph.systems import Systems
 from opsgraph.orchestrator import Orchestrator
+from opsgraph.predictions import PredictionsAgent
 
 def fresh():
     return Systems.from_seed(), default_context(), HumanQueue()
@@ -101,7 +102,21 @@ def sc_full_operation_end_state():
             and o["customs_flags"] == 3 and o["audited_writes"] == len(s.writes)
             and s.deliveries["SHP-3002"]["status"] == "rescheduled")
 
+def sc_predictions_promotion_gate():
+    s, ctx, q = fresh(); agent = PredictionsAgent(s, ctx, q)
+    agent.run()
+    # backtest passed, but the incumbent still serves and nothing is saved
+    if agent.store.champion != "incumbent:planned-days" or s.models: return False
+    if agent.predict_eta("DEN-DAL", 2.0) != 2.0: return False
+    item = [i for i in q.items if i.agent == "predictions" and i.kind == "approval"][0]
+    q.decide(item.id, approve=True); agent.apply_approved()
+    return (agent.store.champion == "challenger:lane_mean_delay"
+            and "challenger:lane_mean_delay" in s.models
+            and agent.predict_eta("DEN-DAL", 2.0) > 3.0
+            and any(w.system == "PREDICTIONS" for w in s.writes))
+
 SCENARIOS = [
+    ("predictions: backtest gate + human-approved promotion only", sc_predictions_promotion_gate),
     ("full operation: orchestrated end state across all systems", sc_full_operation_end_state),
     ("clean orders entered with correct totals", sc_clean_orders_entered),
     ("bad orders never entered, escalated instead", sc_bad_orders_never_entered),

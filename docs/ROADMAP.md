@@ -20,19 +20,21 @@ Build standard: docs/IDEOLOGY.md (the five rules every session here follows).
 - [x] **Business-model mirror** — BM1–BM4 in the coverage plan;
   docs/BUSINESS_MODEL.md (Pedestal's model from public sources only;
   go-live pricing $25K–$50K added 2026-12-13 when they published it).
-- [x] **Coverage: 16 of 17 functional rows COVERED** with tests +
-  end-state scenarios (29 tests, 15/15 scenarios, CI green).
+- [x] **Coverage: 17 of 17 functional rows COVERED** with tests +
+  end-state scenarios (34 tests, 16/16 scenarios, CI green).
 
 ## Next (queued)
 
-- [ ] **W8 / A5 — Predictions agent** (added 2026-12-13 from Pedestal's
-  new Predictions product page): ETA model over shipment history;
-  **backtest gate** — a challenger must beat the incumbent rule on
-  held-out months before it can be saved; **champion/challenger with
-  human-approved promotion** through the existing queue — the
-  correction-to-Context pattern applied to models. Acceptance follows
-  the coverage plan's rule: demo behaviour + unit tests + at least one
-  end-state scenario + coverage row flipped to COVERED with evidence.
+- (none in this repo — the gateway components 4–5 below are next in the pair)
+
+- [x] **W8 / A5 — Predictions agent** (built 2026-12-14): ETA challenger
+  (planned days + per-lane mean delay) over simulated shipment history
+  (720 rows, seed 7); **backtest gate** on the held-out newest 3 months:
+  MAE 0.3414d vs incumbent 0.8396d (59.34% better,
+  results/predictions_backtest.json); a losing challenger is discarded;
+  **champion/challenger promotion only through the human queue** —
+  demo_predictions.py, 5 unit tests, 1 end-state scenario, in the
+  orchestrator roster. Coverage row W8 flipped to COVERED.
 
 ## Later / conditional
 

@@ -24,6 +24,7 @@ from .agents import (CustomsComplianceAgent, DeliveryCoordinationAgent,
 from .channels import ChannelSet
 from .context_layer import ContextLayer
 from .human_queue import HumanQueue
+from .predictions import PredictionsAgent
 from .systems import Systems
 
 # Representative customer questions the Q&A agent fields during an
@@ -69,7 +70,7 @@ class Orchestrator:
     analyst last among the watchers (it sweeps what the others did)."""
 
     ORDER = ["documents", "orders", "delivery", "labor", "maintenance",
-             "customs", "analyst", "qa"]
+             "customs", "analyst", "qa", "predictions"]
 
     def __init__(self, systems: Systems, ctx: ContextLayer, queue: HumanQueue,
                  llm=None, channels: ChannelSet | None = None):
@@ -88,6 +89,7 @@ class Orchestrator:
             "customs": lambda: CustomsComplianceAgent(s, c, q, llm=self.llm).run(),
             "analyst": lambda: OpsAnalystAgent(s, c, q, llm=self.llm).run(),
             "qa": lambda: self._run_qa(),
+            "predictions": lambda: PredictionsAgent(s, c, q).run(),
         }
 
     def _run_qa(self):
@@ -120,6 +122,9 @@ class Orchestrator:
                 report.outcomes["analyst_findings"] = len(findings)
             if name == "customs":
                 report.outcomes["customs_flags"] = len(findings)
+            if name == "predictions":
+                # the agent only ever QUEUES a promotion; a human decides
+                report.outcomes["predictions_promotions_queued"] = len(run.escalations)
         qa_answered, qa_escalated = getattr(self, "_qa", (0, 0))
         new_writes = self.systems.writes[writes_before:]
         deliveries = sum(1 for w in new_writes if w.system == "TMS")
