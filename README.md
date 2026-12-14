@@ -27,17 +27,7 @@
 
 ## How it fits together
 
-```mermaid
-flowchart LR
-    A[Orchestrator] --> B[Agents]
-    B --> C[Systems of record]
-    B --> D[Context Layer]
-    B --> E[Human queue]
-    F[MCP server] --> B
-    D --> G[Invalidation bridge]
-    G --> H[llm-gateway]
-    B -.->|LLM calls| H
-```
+![How it fits together](docs/assets/flow.svg)
 
 The orchestrator runs nine workflow agents in dependency order
 (documents, orders, delivery, labor, maintenance, customs, analyst,

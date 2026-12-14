@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 400" font-family="ui-sans-serif, system-ui, sans-serif">
+  <rect width="1240" height="400" fill="#F7F3EC"/>
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#1E2A32"/>
+    </marker>
+  </defs>
+  <rect x="420" y="26" width="400" height="58" rx="14" fill="#FFFDF8" stroke="#1E2A32" stroke-width="2"/>
+  <text x="620" y="62" font-size="19" font-weight="600" fill="#1E2A32" text-anchor="middle">Orchestrator — one operation, per-customer roster</text>
+  <g stroke="#1E2A32" stroke-width="2" fill="none">
+    <line x1="620" y1="84" x2="620" y2="112" marker-end="url(#ar)"/>
+  </g>
+  <!-- agent chips -->
+  <g fill="#FFFDF8" stroke="#1E2A32" stroke-width="2">
+    <rect x="30" y="118" width="176" height="54" rx="12"/><rect x="224" y="118" width="176" height="54" rx="12"/>
+    <rect x="418" y="118" width="176" height="54" rx="12"/><rect x="612" y="118" width="176" height="54" rx="12"/>
+    <rect x="806" y="118" width="176" height="54" rx="12"/><rect x="1000" y="118" width="210" height="54" rx="12"/>
+    <rect x="241" y="190" width="176" height="54" rx="12"/><rect x="435" y="190" width="176" height="54" rx="12"/>
+    <rect x="629" y="190" width="176" height="54" rx="12"/><rect x="823" y="190" width="176" height="54" rx="12"/>
+  </g>
+  <g fill="#1E2A32" text-anchor="middle" font-size="16">
+    <text x="118" y="151">Documents</text><text x="312" y="151">Orders</text>
+    <text x="506" y="151">Delivery</text><text x="700" y="151">Labor</text>
+    <text x="894" y="151">Maintenance</text><text x="1105" y="151">Customs</text>
+    <text x="329" y="223">Ops Analyst</text><text x="523" y="223">Shipping Q&amp;A</text>
+    <text x="717" y="223">Improvement</text><text x="911" y="223" fill="#8A5A3B" font-weight="600">Predictions · new</text>
+  </g>
+  <g stroke="#1E2A32" stroke-width="2" fill="none">
+    <line x1="620" y1="244" x2="620" y2="272" marker-end="url(#ar)"/>
+  </g>
+  <!-- platform row -->
+  <g fill="#FFFDF8" stroke="#1E2A32" stroke-width="2">
+    <rect x="30" y="278" width="272" height="72" rx="14"/>
+    <rect x="330" y="278" width="272" height="72" rx="14"/>
+    <rect x="630" y="278" width="272" height="72" rx="14"/>
+    <rect x="930" y="278" width="280" height="72" rx="14"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="166" y="308" font-size="17" font-weight="600" fill="#1E2A32">Systems of record</text>
+    <text x="166" y="332" font-size="13" fill="#5A6B73">ERP · TMS · WMS · email</text>
+    <text x="466" y="308" font-size="17" font-weight="600" fill="#1E2A32">Context Layer</text>
+    <text x="466" y="332" font-size="13" fill="#5A6B73">versioned rules + Logistics Graph</text>
+    <text x="766" y="308" font-size="17" font-weight="600" fill="#1E2A32">Human queue</text>
+    <text x="766" y="332" font-size="13" fill="#5A6B73">the unusual is never auto-decided</text>
+    <text x="1070" y="308" font-size="17" font-weight="600" fill="#1E2A32">llm-gateway</text>
+    <text x="1070" y="332" font-size="13" fill="#5A6B73">guarded cache · invalidation bridge · MCP</text>
+  </g>
+  <text x="620" y="382" font-size="13" fill="#5A6B73" text-anchor="middle">every write is audited — agent, system, and the Context version in force</text>
+</svg>
