@@ -28,15 +28,22 @@
 ## How it fits together
 
 ```mermaid
-flowchart TB
-    O[Orchestrator<br/>dependency-ordered run, per-customer rosters] --> A1[Documents] --> A2[Orders] --> A3[Delivery] --> A4[Labor] --> A5[Maintenance] --> A6[Customs] --> A7[Analyst] --> A8[Q&A]
-    A1 & A2 & A3 & A4 & A5 & A6 & A7 & A8 --> S[(ERP · TMS · WMS · Email<br/>simulated systems of record)]
-    A1 & A2 & A3 & A4 & A5 & A6 & A7 & A8 --> C[(Context Layer<br/>versioned rules + Logistics Graph)]
-    A1 & A2 & A3 & A4 & A5 & A6 & A7 & A8 --> Q[Human queue<br/>approvals gate every unusual write]
-    M[MCP server<br/>5 tools] --> A2
-    C -- publish event --> B[Invalidation bridge] --> G[llm-gateway<br/>entity-guarded cache]
-    A2 & A3 -. LLM calls .-> G
+flowchart LR
+    A[Orchestrator] --> B[Agents]
+    B --> C[Systems of record]
+    B --> D[Context Layer]
+    B --> E[Human queue]
+    F[MCP server] --> B
+    D --> G[Invalidation bridge]
+    G --> H[llm-gateway]
+    B -.->|LLM calls| H
 ```
+
+The orchestrator runs nine workflow agents in dependency order
+(documents, orders, delivery, labor, maintenance, customs, analyst,
+Q&A, predictions). Every agent reads and writes the same systems of
+record, resolves rules through the Context Layer, and routes anything
+unusual to the human queue.
 
 **Docs:** [docs/PEDESTAL_COVERAGE_PLAN.md](docs/PEDESTAL_COVERAGE_PLAN.md)
 (17/17 rows covered) ·
