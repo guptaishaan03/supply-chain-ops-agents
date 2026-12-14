@@ -28,8 +28,13 @@ GATEWAY_DIR = os.path.expanduser("~/workspace/projects/llm-gateway")
 PORT = 8017
 BASE = f"http://127.0.0.1:{PORT}"
 
+# localhost only: never route through the environment's proxy (a broken
+# proxy/no_proxy setup makes urlopen fail while the gateway is healthy —
+# "gateway did not come up" was this client, not the gateway)
+_OPENER = urllib.request.build_opener(urllib.request.ProxyHandler({}))
+
 def get(path: str) -> dict:
-    with urllib.request.urlopen(BASE + path, timeout=10) as r:
+    with _OPENER.open(BASE + path, timeout=10) as r:
         return json.loads(r.read())
 
 def wait_health() -> None:
